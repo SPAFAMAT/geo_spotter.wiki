@@ -11,11 +11,7 @@ Geo Spotter è un'applicazione che permette di "spottare" punti di interesse pre
 |  Paduraru Danut Razvan   |     [@PettingStrings](https://www.github.com/PettingStrings)     |
 
 
-# Table of contents <!-- omit in toc -->
-- [Descrizione del progetto IdS 2023-2024](#descrizione-del-progetto-ids-2023-2024)
-  - [Attori](#attori)
-  - [Legenda](#legenda)
-  - [Link utili](#link-utili)
+
 
 # Descrizione del progetto IdS 2023-2024
 
