@@ -1,26 +1,4 @@
-# Actors <!-- omit in toc -->
-Questo file contiene le definizioni di tutti gli attori 
-
-## Table Of Contents <!-- omit in toc -->
-- [Attori primari del sito](#attori-primari-del-sito)
-  - [Utente](#utente)
-  - [Utente Autenticato](#utente-autenticato)
-    - [Come diventarlo](#come-diventarlo)
-  - [Contributor](#contributor)
-    - [Come diventarlo](#come-diventarlo-1)
-  - [Contributor Autorizzato](#contributor-autorizzato)
-    - [Come diventarlo](#come-diventarlo-2)
-  - [Curatore](#curatore)
-    - [Come diventarlo](#come-diventarlo-3)
-  - [Animatore](#animatore)
-    - [Come diventarlo](#come-diventarlo-4)
-- [Altri attori](#altri-attori)
-  - [Social Media Manager](#social-media-manager)
-  - [Sindaco](#sindaco)
-  - [Gestore Piattaforma](#gestore-piattaforma)
-- [Permessi](#permessi)
-  - [Legenda](#legenda)
-  - [ACL](#acl)
+Qua vengono definiti i ruoli esistenti nel sito.
 
 # Attori primari del sito
 
