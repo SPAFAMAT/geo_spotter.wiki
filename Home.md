@@ -1,4 +1,4 @@
-##Geo Spotter
+## Geo Spotter
 
 Geo Spotter è un'applicazione che permette di "spottare" punti di interesse presenti sul territorio come ad esempio chiese, monumenti, eventi e tanto altro!
 
