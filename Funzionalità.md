@@ -11,54 +11,75 @@ I casi d'uso vengono presentate in due formati:
 
 # Casi d'uso, formato breve
 
-## Visualizza contest contribuzione
-_Un utente visualizza un contest di contribuzione precedentemente inserito da un animatore.
-L'utente può consultare le statistiche e i materiali frutto dell' iniziativa.
-L'utente (se lo desidera) può ricevere una notifica per essere a conoscenza del contributor e/o contributor autorizzato **Most Valuable** dell'iniziativa._
+## Interazione Contest di Contribuzione
+_L' animatore crea un contest di contribuzione, coinvolgendo uno o più contributors e/o contributos autorizzati.
+L'animatore associa il contest ad un preciso comune o zona.
+L'animatore crea contest di contrubizione aperti o su invito.
+I contributors e/o contributos autorizzati ricevono un messaggio dove viene proposto loro di aderire al contest, qualora l'iniziativa fosse su invito.
+Il sistema pubblica il contest di contribuzione quando viene raggiunto un numero minimo di partecipanti, aggiungendo il contest di contribuzione alla piattaforma._
 
-## Elimina contest contribuzione
-_Il sistema elimina il contest di contribuzione quando scaduto. Il tempo elimina automaticamente il contest, e il contenuto fornito a tutti gli utenti viene aggiornato._
+_Un utente visualizza un contest di contribuzione.
+L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa._
 
-## Inserisci contest contribuzione
- _Un animatore crea un contest di contribuzione, coinvolgendo uno o più contributors e/o contributos autorizzati.
-   Il contest di contribuzione si svolge interno di **un singolo comune** dando modo di valorizzare in modo mirato una zona specifica._
+_Al termine dell' iniziativa, il sistema nasconde agli utenti il contest di contribuzione.
+ Un curatore validerà i contenuti "consoni" prodotti dall'iniziativa, pubblicandoli nella piattaforma, e eliminerà quelli inadatti._
 
-## Interagisci nodo
-_Un utente dopo aver effettuato l'accesso alla piattaforma, decide di consultare il contenuto di un nodo, guardando le informazioni al suo interno._
+## Interazione Punto di Interesse
+_L' utente accede alla piattaforma con la necessità di visualizzare un certo punto di interesse.
+L'utente ricerca nel sistema il punto di interesse desiderato.
+Il sistema restituisce all' utente il punto di interesse richiesto.
+L'utente accede alla sezione di dettaglio del punto di interesse ricercato, **visualizzandone il contenuto**._
 
-## Report nodo
-_Un utente dopo aver consultato il contenuto di un nodo e dopo aver riscontrato delle informazioni incogrue, decide di inviare una segnalazione._
+_Il sistema mostra all' utente le informazioni relative a quel punto di interesse, illustrando foto e recensioni inserite da altri utenti. L'utente può segnalare eventuali contenuti inadatti ad un Curatore._
+_L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato._
 
-## Inserisci nodo
-_Un utente dopo aver consultato il contenuto di un nodo e dopo aver riscontrato delle informazioni incogrue, decide di inviare una segnalazione._
+## Interazione itinerario
+_L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari di un certo comune.
 
-## Visualizza foto
-_Un utente nella consultazione del contenuto di un nodo visualizza le foto associate a quel dato nodo._
+L'utente inserisce le sue credenziali.
+Il sistema restituisce la sessione all' utente.
+L'utente ricerca nel sistema il comune della quale vuole visualizzare gli itinerari desiderati.
+Il sistema restituisce all' utente tutti i punti di interesse relativi al comune richiesto. 
+L'utente inserisce la richiesta di visualizzazione degli itinerari.
+Il sistema mostra all' utente tutti itinerari relativi alla comune desiderato.
+L'utente seleziona uno degli itinerari suggeriti e lo visualizza.
+Il sistema apre una pagina di dettaglio dell' itinerario selezionato mostrando informazioni come Punti di Interesse coinvolti, durata dell' Itinerario e numero di utenti GeoSpotter che l'hanno percorso.
+L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario.
+L'utente ha anche la possibilità di inviare una segnalazione associata a quell' itinerario qualora riscontrasse delle informazioni incongrue.
 
-## Report foto
-_Un utente nella consultazione del contenuto di un nodo visualizza le foto associate a quel dato nodo e riscontra delle informazioni incongrue, pertanto invia una segnalazione._
+Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selezionato.
+L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio._
 
-## Inserisci foto
-_Un utente nella consultazione del contenuto di un nodo visualizza le foto associate a quel dato nodo e invia una richista di inserimento di una o più foto._
+## Esecuzione aggiornamento
 
-## Visualizza recensione
-_Un utente nella consultazione del contenuto di un nodo visualizza le recensioni associate a quel dato nodo consultando il loro contenuto._
+## Richiesta aggiornamento
+_L'utente accede alla piattaforma.
 
-## Report recensione
-_Un utente nella consultazione del contenuto di un nodo visualizza le recensioni associate a quel dato nodo e riscontra delle informazioni incongrue, pertanto decide di inviare una segnalazione._
+L'utente inserisce le sue credenziali.
+Il sistema restituisce la sessione all' utente.
 
-## Inserisci recensione
-_Un utente nella consultazione del contenuto di un nodo visualizza le recensioni associate a quel dato nodo e invia una richiesta di inserimento di una recensione._
+L'utente ricerca nella piattaforma un contenuto.
+Il sistema restituisce all' utente il contenuto desiderato.
+L'utente consulta il contenuto e rileva delle inadeguatezze riguardo esso.
+L'utente seleziona la sezione di aggiornamento relativa a quel dato contenuto.
+Il sistema mostra le possibili richieste effettuabili sul contenuto selezionato.
+L'utente sceglie una richiesta specifica.
+L'utente compila il modulo della richiesta e la invia.
+Il sistema inoltra la richiesta ad un curatore.
+Il curatore accetta la richiesta.
+Il sistema aggiorna il suo contenuto, apportando la modifica richiesta dall' utente._
 
-## Visualizza itinerario
-## Report itinerario
-## Inserisci itinerario
 
-## Valida contenuto
+
 ## Effettua ricorso
+_Un utente, dopo aver inviato una richiesta di aggiornamento, gli viene restituita da un Curatore una risposta negativa alla richiesta da lui fatta.
+L'utente può quindi riformulare la richiesta di aggiornamento, in visione delle informazioni fornite dal curatore, e inviarla nuovamente.
+Il Curatore si occupa di accettare o rifiutare la nuova richiesta di aggiornamento._
 
-## Switch livello utente
-## Autentica (mettemolo pls, me assumo io le colpe)
+## Upgrade livello utente
+_Un utente esegue un azione di aiuto alla gestione del sistema. Il sistema incrementa il punteggio dell'utente.
+L'utente ha punteggio a sufficienza per accedere al livello utente successivo._
+
 
 # Casi d'uso (formato dettagliato)
 ## Interagisci nodo
