@@ -8,7 +8,7 @@ Queste funzionalità sono state presentate in due formati diversi:
 
 * **Breve:**
 utile per capire che cosa fà il caso d'uso.
-* **Dettegliato:## **
+* **Dettegliato:**
 utile per capire cosa fà il caso d'uso tenendo conto di ogni possibile dettaglio. 
 
 # Casi d'uso, formato breve
