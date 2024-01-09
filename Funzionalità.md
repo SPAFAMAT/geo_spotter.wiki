@@ -15,34 +15,13 @@ utile per capire cosa fà il caso d'uso tenendo conto di ogni possibile dettagli
 
 ## Interazione Contest di Contribuzione
 L'animatore accede alla piattaforma con la necessità di inserire un nuovo contest di contribuzione. L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla sezione di aggiornamento. Il sistema reindirizza l'utente alla sezione di aggiornamento.
-L' animatore crea un contest di contribuzione. Il sistema richiede all'animatore di compilare un modulo contenente le informazioni obbligatorie per la creazione del contest di contribuzione. L'animatore riempe il modulo aggiungendo le informazioni richieste quali: **contest aperto o chiuso, quali contributor e/o contributor autorizzati invitati, durata del contest, location del contest.** I contributors e/o contributos autorizzati ricevono un messaggio dove viene proposto loro di aderire al contest, qualora l'iniziativa fosse su invito. Il sistema pubblica il contest di contribuzione quando viene raggiunto un numero minimo di partecipanti, aggiungendo il contest di contribuzione alla piattaforma. Un utente visualizza un contest di contribuzione. L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa. Al termine dell' iniziativa, il sistema nasconde agli utenti il contest di contribuzione. Un curatore validerà i contenuti "consoni" prodotti dall'iniziativa, pubblicandoli nella piattaforma, e eliminerà quelli inadatti.
+L' animatore crea un contest di contribuzione. Il sistema richiede all'animatore di compilare un modulo contenente le informazioni obbligatorie per la creazione del contest di contribuzione. L'animatore riempe il modulo aggiungendo le informazioni richieste quali: **contest aperto o chiuso, quali contributor e/o contributor autorizzati invitati, durata del contest, location del contest.** I contributors e/o contributos autorizzati ricevono un messaggio dove viene proposto loro di aderire al contest, qualora l'iniziativa fosse su invito. Il sistema pubblica il contest di contribuzione quando viene raggiunto un numero minimo di partecipanti, aggiungendo il contest di contribuzione alla piattaforma. Un utente visualizza un contest di contribuzione. L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa. Al termine dell' iniziativa, il sistema nasconde agli utenti il contest di contribuzione. Il curatore validerà i contenuti "consoni" prodotti dall'iniziativa, pubblicandoli nella piattaforma, e eliminerà quelli inadatti.
 
 ## Interazione Punto di Interesse
-_L' utente accede alla piattaforma con la necessità di visualizzare un certo punto di interesse.
-L'utente ricerca nel sistema il punto di interesse desiderato.
-Il sistema restituisce all' utente il punto di interesse richiesto.
-L'utente accede alla sezione di dettaglio del punto di interesse ricercato, **visualizzandone il contenuto**._
-
-_Il sistema mostra all' utente le informazioni relative a quel punto di interesse, illustrando foto e recensioni inserite da altri utenti. L'utente può segnalare eventuali contenuti inadatti ad un Curatore._
-_L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato._
+L' utente accede alla piattaforma con la necessità di visualizzare un certo punto di interesse. L'utente richiede l'accesso alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente ricerca nel sistema il punto di interesse che vuole visualizzare. Il sistema restituisce all' utente il punto di interesse richiesto. L'utente accede alla sezione di dettaglio del punto di interesse ricercato, **visualizzandone il contenuto**. Il sistema mostra all' utente le informazioni relative a quel punto di interesse, illustrando contenuti di vario tipo, inseriti da altri utenti. L'utente può segnalare eventuali contenuti inadatti ad un Curatore se autenticato. L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato.
 
 ## Interazione itinerario
-_L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari di un certo comune.
-
-L'utente inserisce le sue credenziali.
-Il sistema restituisce la sessione all' utente.
-
-L'utente ricerca nel sistema il comune della quale vuole visualizzare gli itinerari desiderati.
-Il sistema restituisce all' utente tutti i punti di interesse relativi al comune richiesto. 
-L'utente inserisce la richiesta di visualizzazione degli itinerari.
-Il sistema mostra all' utente tutti itinerari relativi alla comune desiderato.
-L'utente seleziona uno degli itinerari suggeriti e lo visualizza.
-Il sistema apre una pagina di dettaglio dell' itinerario selezionato mostrando informazioni come Punti di Interesse coinvolti, durata dell' Itinerario e numero di utenti GeoSpotter che l'hanno percorso.
-L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario.
-L'utente ha anche la possibilità di inviare una segnalazione associata a quell' itinerario qualora riscontrasse delle informazioni incongrue.
-
-Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selezionato.
-L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio._
+L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari relativi a un certo comune. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente richiede l'accesso alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente ricerca nel sistema il comune della quale vuole visualizzare gli itinerari desiderati. Il sistema restituisce all' utente  tutti i punti di interesse relativi al comune richiesto. L'utente inserisce la richiesta di visualizzazione degli itinerari. Il sistema mostra all' utente tutti itinerari relativi alla comune desiderato. L'utente seleziona uno degli itinerari suggeriti e lo visualizza. Il sistema apre una pagina di dettaglio dell' itinerario selezionato mostrando informazioni come **Punti di Interesse coinvolti, durata dell' Itinerario e numero di utenti GeoSpotter che l'hanno percorso.** L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. L'utente ha anche la possibilità di inviare una segnalazione associata a quell' itinerario qualora riscontrasse delle informazioni incongrue. Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selezionato. L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio.
 
 ## Esecuzione aggiornamento
 _Un contributor autorizzato accede alla 
