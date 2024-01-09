@@ -25,6 +25,7 @@ L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari
 
 ## Esecuzione aggiornamento
 _Un contributor autorizzato accede alla 
+
 ## Richiesta aggiornamento
 _L'utente accede alla piattaforma.
 
@@ -43,13 +44,12 @@ Il curatore accetta la richiesta.
 Il sistema aggiorna il suo contenuto, apportando la modifica richiesta dall' utente._
 
 
-
 ## Effettua ricorso
 _Un utente, dopo aver inviato una richiesta di aggiornamento, gli viene restituita da un Curatore una risposta negativa alla richiesta da lui fatta.
 L'utente può quindi riformulare la richiesta di aggiornamento, in visione delle informazioni fornite dal curatore, e inviarla nuovamente.
 Il Curatore si occupa di accettare o rifiutare la nuova richiesta di aggiornamento._
 
-## Upgrade livello utente
+## Cambio livello utente
 _Un utente esegue un azione di aiuto alla gestione del sistema. Il sistema incrementa il punteggio dell'utente.
 L'utente ha punteggio a sufficienza per accedere al livello utente successivo._
 
