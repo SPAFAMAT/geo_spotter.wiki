@@ -1,28 +1,21 @@
 # Quali funzionalità offre geo_spotter?
-GeoSpotter è una piattaforma che valorizza e digitalizza le varie località della penisola.
-Questa valorizzazione e digitalizzazione viene data attraverso il **caricamento**, **management**, e **consultazione** da parte degli utenti di informazioni e punti di interesse.
+GeoSpotter è una piattaforma che valorizza e digitalizza le varie località presenti nella penisola.
+Questa valorizzazione e digitalizzazione viene fatta attraverso il **caricamento**, **management**, e **consultazione** da parte degli utenti di contenuti di diverso tipo.
 
 **Diversi livelli di dettaglio**
-Sotto elencati verranno presentate le funzionalità, conosciute come **casi d'uso** che descrivono quali funzionalità GeoSpotter offre.
-I casi d'uso vengono presentate in due formati:
+Sotto verranno presentate le funzionalità, conosciute come **casi d'uso** che descrivono quali funzionalità GeoSpotter offre.
+Queste funzionalità sono state presentate in due formati diversi:
 
-* **Breve**: non più lungo di un paragrafo e descrive solo la sequenza principale.
-* **Dettegliato**: illustra in modo completo e dettagliato tutti i passi dell caso d'uso, tenendo in considerazione anche  le variazioni.
+* **Breve:**
+utile per capire che cosa fà il caso d'uso.
+* **Dettegliato:## **
+utile per capire cosa fà il caso d'uso tenendo conto di ogni possibile dettaglio. 
 
 # Casi d'uso, formato breve
 
 ## Interazione Contest di Contribuzione
-_L' animatore crea un contest di contribuzione, coinvolgendo uno o più contributors e/o contributos autorizzati.
-L'animatore associa il contest ad un preciso comune o zona.
-L'animatore crea contest di contrubizione aperti o su invito.
-I contributors e/o contributos autorizzati ricevono un messaggio dove viene proposto loro di aderire al contest, qualora l'iniziativa fosse su invito.
-Il sistema pubblica il contest di contribuzione quando viene raggiunto un numero minimo di partecipanti, aggiungendo il contest di contribuzione alla piattaforma._
-
-_Un utente visualizza un contest di contribuzione.
-L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa._
-
-_Al termine dell' iniziativa, il sistema nasconde agli utenti il contest di contribuzione.
- Un curatore validerà i contenuti "consoni" prodotti dall'iniziativa, pubblicandoli nella piattaforma, e eliminerà quelli inadatti._
+L'animatore accede alla piattaforma con la necessità di inserire un nuovo contest di contribuzione. L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla sezione di aggiornamento. Il sistema reindirizza l'utente alla sezione di aggiornamento.
+L' animatore crea un contest di contribuzione. Il sistema richiede all'animatore di compilare un modulo contenente le informazioni obbligatorie per la creazione del contest di contribuzione. L'animatore riempe il modulo aggiungendo le informazioni richieste quali: **contest aperto o chiuso, quali contributor e/o contributor autorizzati invitati, durata del contest, location del contest.** I contributors e/o contributos autorizzati ricevono un messaggio dove viene proposto loro di aderire al contest, qualora l'iniziativa fosse su invito. Il sistema pubblica il contest di contribuzione quando viene raggiunto un numero minimo di partecipanti, aggiungendo il contest di contribuzione alla piattaforma. Un utente visualizza un contest di contribuzione. L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa. Al termine dell' iniziativa, il sistema nasconde agli utenti il contest di contribuzione. Un curatore validerà i contenuti "consoni" prodotti dall'iniziativa, pubblicandoli nella piattaforma, e eliminerà quelli inadatti.
 
 ## Interazione Punto di Interesse
 _L' utente accede alla piattaforma con la necessità di visualizzare un certo punto di interesse.
@@ -38,6 +31,7 @@ _L'utente accede alla piattaforma con la necessità di visualizzare gli itinerar
 
 L'utente inserisce le sue credenziali.
 Il sistema restituisce la sessione all' utente.
+
 L'utente ricerca nel sistema il comune della quale vuole visualizzare gli itinerari desiderati.
 Il sistema restituisce all' utente tutti i punti di interesse relativi al comune richiesto. 
 L'utente inserisce la richiesta di visualizzazione degli itinerari.
@@ -51,7 +45,7 @@ Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selez
 L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio._
 
 ## Esecuzione aggiornamento
-
+_Un contributor autorizzato accede alla 
 ## Richiesta aggiornamento
 _L'utente accede alla piattaforma.
 
