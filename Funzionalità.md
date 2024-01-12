@@ -17,6 +17,7 @@ Questa distinzione è stata fatta per dare la possibilità di suddividere la let
 Indipendentemente da quale tipo di formato si sceglie di leggere consiglio di consultare nella lettura [glossario](Glossario), che permetterà di comprendere, disambiguare (qualora si presentassero delle ambiguità) e conoscere al meglio la funzionalità (caso d'uso).
 
 # Casi d'uso, formato breve
+Riportare solamente la sequenza principale di un caso d'uso è utile in determinati contesti per semplificare la documentazione e concentrarsi sugli aspetti fondamentali del comportamento del sistema. La sequenza principale rappresenta il flusso di eventi che si verificano tra l'attore e il sistema durante l'esecuzione del caso d'uso, senza includere dettagli o scenari alternativi.
 
 ## Interazione Contest di Contribuzione
 L'animatore accede alla piattaforma con la necessità di inserire un nuovo contest di contribuzione. L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla sezione di aggiornamento. 
