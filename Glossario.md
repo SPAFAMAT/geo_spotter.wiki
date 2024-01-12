@@ -13,3 +13,4 @@ Nella stesura dei requisiti, in termini di struttura grammaticale dei casi d'uso
 * Contenuto: qualsiasi contenuto all' interno dell' sistema come punto di interesse, comune, foto, descrizione e recensione.
 * Sezione di navigazione: mappa
 * Sezione di aggiornamento: dove posso effettuare richieste di report o inserimento.
+* Barra di ricerca di un punto di interesse: dove è possibile ricercare un nodo per il suo nome.
