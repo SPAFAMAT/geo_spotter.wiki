@@ -14,5 +14,6 @@ Nella stesura dei requisiti, in termini di struttura grammaticale dei casi d'uso
 * Sezione di navigazione: mappa
 * Sezione di aggiornamento: dove posso effettuare richieste di report o inserimento.
 * Barra di ricerca di un punto di interesse: dove è possibile ricercare un nodo per il suo nome.
-* Informazioni(creazione contest): aperto o chiuso, contributor e/o contributor autorizzati invitati, durata del contest, location del contest, animatore coinvolto.
-*
+* Informazioni (creazione di un contest di contribuzione): aperto o chiuso, contributor e/o contributor autorizzati invitati, durata del contest, location del contest, animatore coinvolto.
+* Informazioni (visualizzazione punto di interesse):
+* Informazioni (visualizzazione di un itinerario): punti di interesse coinvolti, durata e numero di utenti che l'hanno percorso.
