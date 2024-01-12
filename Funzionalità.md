@@ -56,11 +56,11 @@ Il sistema aggiorna i contenuti dell'itinerario.
 ## Interazione mappa
 **Consultazione**
 
-L' utente accede alla piattaforma con la necessità di visualizzare un punto di interesse relativo ad un certo comune. L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente accede alla sezione di dettaglio del punto di interesse. 
+L' utente accede alla piattaforma con la necessità di visualizzare un punto di interesse relativo ad un certo comune. L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente accede alla sezione di dettaglio del punto di interesse. L'utente
 
 **Conclusione e prodotti**
 
-L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato. Terminata la consultazione, l'utente esce dalla piattaforma.
+L'utente, terminata la consultazione, chiude la pagina di dettaglio del punto di interesse e esce dall' applicazione.
 
 
 ## Esecuzione aggiornamento
