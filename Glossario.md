@@ -26,7 +26,7 @@ Ad un contest di contribuzione possono partecipare solamente le figure di contri
 
 # Sezione di aggiornamento
 ## Significato
-Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto), [contest di contribuzione] (#contest-di-contribuzione) e itinerari.
+Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto), [contest di contribuzione](#contest-di-contribuzione) e itinerari.
 * Sinonimi: sezione di contribuzione.
 
 # ---
