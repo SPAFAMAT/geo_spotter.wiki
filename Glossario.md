@@ -29,10 +29,17 @@ Ad un contest di contribuzione possono partecipare solamente le figure di contri
 Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto), [contest di contribuzione](#contest-di-contribuzione) e itinerari.
 * Sinonimi: sezione di contribuzione.
 
+# Sezione di navigazione
+## Significato
+Sezione dell' applicazione dove è possibile visualizzare i vari [punti di interesse](#punto-di-interesse) della [piattaforma](#piattaforma).
+* Sinonimi: sistema, software, portale.
+
 # Piattaforma
 ## Significato
 Termine generico che rappresenta il software nella sua interezza.
 * Sinonimi: sistema, software, portale.
+
+
 
 # ---
 # Punti Fiducia
