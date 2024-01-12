@@ -44,10 +44,14 @@ Il contributor accede alla piattaforma con la necessità di richiedere l'inserim
 
 Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. Il sistema aggiunge l'itinerario oggetto della richiesta alla piattaforma.
 
-**Conclusione e prodotti**
+**Consultazione**
 
 L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione di navigazione](Glossario#sezione-di-navigazione). Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare.
-Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse richiesto. L'utente, nella sezione di visualizzazione di dettaglio del punto di interesse, richiede di visualizzare gli itinerari che coinvolgono quel dato punto. Il sistema mostra all' utente i vari itinerari relativi al punto di interesse richiesto. L'utente seleziona uno specifico itinerario. Il sistema apre una pagina di dettaglio dell' itinerario selezionato. L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. Terminata la consultazione, l'utente esce dalla piattaforma e intraprende il suo viaggio. Il sistema aggiorna i contenuti dell'itinerario.
+Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse richiesto. L'utente, nella sezione di visualizzazione di dettaglio del punto di interesse, richiede di visualizzare gli itinerari che coinvolgono quel dato punto. Il sistema mostra all' utente i vari itinerari relativi al punto di interesse richiesto. L'utente seleziona uno specifico itinerario. Il sistema apre una pagina di dettaglio dell' itinerario selezionato. L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. Terminata la consultazione, l'utente esce dalla piattaforma e intraprende il suo viaggio. 
+
+**Conclusione e prodotti**
+
+Il sistema aggiorna i contenuti dell'itinerario.
 
 ## Interazione mappa
 **Consultazione**
