@@ -16,7 +16,7 @@ Punto di interesse, foto, recensione,  ...
 
 # Contest di contribuzione
 Un contest di contribuzione è un iniziativa organizzata da un curatore utile a produrre nuovi contenuti in un dato comune.
-Ad un contest di contribuzione possono partecipare solamente le figure di contributor e/o contributor autorizzato.
+Ad un contest di contribuzione possono partecipare solamente le figure di contributor e/o contributor autorizzato. Un contest ha sempre una scadenza temporale.
 
 * Sinonimi: iniziativa, evento di contribuzione.
 
