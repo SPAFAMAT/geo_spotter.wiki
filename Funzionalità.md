@@ -32,7 +32,7 @@ L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione
 
 **Conclusione e prodotti**
 
-Il sistema, allo scadere del tempo, nasconde agli utenti il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
+Il sistema, allo scadere del tempo, rende "non visibile" il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
 
 ## Interazione itinerario
 L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari relativi a un certo comune. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente accede alla sezione di navigazione. 
