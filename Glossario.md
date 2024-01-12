@@ -17,10 +17,12 @@ Qualsiasi entità all' interno della piattaforma. Un contenuto può essere aggiu
 ### Esempio
 Punto di interesse, foto, recensione, ...
 
-# 
+# Contest di contribuzione
 ## Significato
-## Sinonimi
+Un contest di contribuzione è un iniziativa organizzata da un curatore utile a produrre nuovi contenuti in un dato comune.
+Ad un contest di contribuzione possono partecipare solamente le figure di contributor e/o contributor autorizzato.
 
+* Sinonimi: iniziativa, evento di contribuzione.
 # ---
 # Punti Fiducia
 
