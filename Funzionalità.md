@@ -28,16 +28,13 @@ L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione
 
 Il sistema, allo scadere del tempo, nasconde agli utenti il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
 
-## Interazione Punto di Interesse
-L' utente accede alla piattaforma con la necessità di visualizzare un certo punto di interesse relativo ad un certo comune. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente accede alla sezione di navigazione.
-
-
-L'utente ricerca nel il punto di interesse che vuole visualizzare. Il sistema restituisce all' utente il punto di interesse richiesto. L'utente accede alla sezione di dettaglio del punto di interesse ricercato, **visualizzandone il contenuto**. Il sistema mostra all' utente le informazioni relative a quel punto di interesse, illustrando contenuti di vario tipo, inseriti da altri utenti. L'utente può segnalare eventuali contenuti inadatti ad un Curatore se autenticato. L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato.
-
 ## Interazione itinerario
 L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari relativi a un certo comune. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente accede alla sezione di navigazione. 
 
 Il sistema reindirizza l'utente nella sezione di navigazione. L'utente ricerca nel sistema il comune della quale vuole visualizzare gli itinerari desiderati. Il sistema restituisce all' utente  tutti i punti di interesse relativi al comune richiesto. L'utente inserisce la richiesta di visualizzazione degli itinerari. Il sistema mostra all' utente tutti itinerari relativi alla comune desiderato. L'utente seleziona uno degli itinerari suggeriti e lo visualizza. Il sistema apre una pagina di dettaglio dell' itinerario selezionato mostrando informazioni come **Punti di Interesse coinvolti, durata dell' Itinerario e numero di utenti GeoSpotter che l'hanno percorso.** L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. L'utente ha anche la possibilità di inviare una segnalazione associata a quell' itinerario qualora riscontrasse delle informazioni incongrue. Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selezionato. L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio.
+
+## Interazione Punto di Interesse
+L' [utente](ruoli#utente) accede alla piattaforma con la necessità di visualizzare un [punto di interesse](Glossario#punto-di-interesse). L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca della sezione di navigazione il nome del punto di interesse che vuole visualizzare. Il sistema restituisce all' utente il punto di interesse richiesto. L'utente accede alla sezione di dettaglio del punto di interesse, visualizzandone il contenuto. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato. Terminata la consultazione, l'utente esce dalla piattaforma.
 
 ## Esecuzione aggiornamento
 Il contributor autorizzato accede alla alla piattaforma con la necessità di eseguire un aggiornamento riguardo un certo contenuto. Il contributor autorizzato inserisce le sue credenziali. Il sistema restituisce la sessione al contributor autorizzato. Il contributor autorizzato accede alla sezione di inserimento. 
