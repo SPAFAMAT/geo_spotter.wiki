@@ -15,7 +15,7 @@ Utile per capire che cosa fà il caso d'uso riportando solo la sequenza principa
 Utile per capire che cosa fà il caso d'uso riportando la sequenza di successo e tutte le sequenze alternative (eccezioni). Comprensione "meno" intuitiva del formato breve e più dettagliata.
 
 Questa distinzione è stata fatta per dare la possibilità di suddividere la lettura in due livelli di approfondimento. 
-### Glossario
+### Per una lettura semplificata consulta il glossario
 Indipendentemente da quale tipo di formato si sceglie di leggere consiglio di consultare nella lettura [glossario](Glossario), che permetterà di comprendere, disambiguare (qualora si presentassero delle ambiguità) e conoscere al meglio la funzionalità (caso d'uso) che si stà leggendo.
 
 # Casi d'uso, formato breve
