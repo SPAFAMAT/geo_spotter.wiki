@@ -23,6 +23,12 @@ Un contest di contribuzione è un iniziativa organizzata da un curatore utile a 
 Ad un contest di contribuzione possono partecipare solamente le figure di contributor e/o contributor autorizzato.
 
 * Sinonimi: iniziativa, evento di contribuzione.
+
+# Sezione di aggiornamento
+## Significato
+Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto).
+* Sinonimi: sezione di contribuzione.
+
 # ---
 # Punti Fiducia
 
