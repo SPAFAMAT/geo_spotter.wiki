@@ -1,46 +1,38 @@
 # Punto di Interesse
-## Significato
 Un punto di interesse è un punto, punto con delle coordinate, posizionato nella sezione di navigazione.
 
 * Sinonimi: **nodo, attrazione**.
 
 # Su invito
-## Significato
 Attribuito ad un contest di contribuzione, indica che l'accesso a quel contest di contribuzione non è aperto a tutti.
 
 * Sinonimi: **numero chiuso, accesso programmato**.
 
 # Contenuto
-## Significato
 Qualsiasi entità all' interno della piattaforma. Un contenuto può essere aggiunto, rimosso o modificato.
 * Sinonimi: **informazione, soggetto**.
 ### Esempio
 Punto di interesse, foto, recensione,  ...
 
 # Contest di contribuzione
-## Significato
 Un contest di contribuzione è un iniziativa organizzata da un curatore utile a produrre nuovi contenuti in un dato comune.
 Ad un contest di contribuzione possono partecipare solamente le figure di contributor e/o contributor autorizzato.
 
 * Sinonimi: iniziativa, evento di contribuzione.
 
 # Sezione di aggiornamento
-## Significato
 Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto), [contest di contribuzione](#contest-di-contribuzione) e itinerari.
 * Sinonimi: sezione di contribuzione.
 
 # Sezione di navigazione
-## Significato
 Sezione dell' applicazione dove è possibile visualizzare i vari [punti di interesse](#punto-di-interesse) della [piattaforma](#piattaforma).
 * Sinonimi: sistema, software, portale.
 
 # Piattaforma
-## Significato
 Termine generico che rappresenta il software nella sua interezza.
 * Sinonimi: sistema, software, portale.
 
 # Richiesta di aggiornamento
-## Significato
 Richiesta di aggiornamento di un certo [contenuto](#contenuto) o itinerario fatta da un [contributor](ruoli#contributor) e inviata ad un [animatore](ruoli#animatore).
 * Sinonimi: domanda di aggiornamento, proposta di aggiornamento.
 
