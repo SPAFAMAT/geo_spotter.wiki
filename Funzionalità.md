@@ -38,9 +38,7 @@ Il sistema, allo scadere del tempo, rende _non visibile_ il contest di contribuz
 
 **Creazione**
 
-Il contributor accede alla piattaforma con la necessità di richiedere l'inserimento di un nuovo itinerario nella piattaforma. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento.
-
-Il contributor richiede al sistema la creazione di un itinerario. Il sistema presenta al contributor il modulo contenente le informazioni per la creazione dell'itinerario richiesto: tra le informazioni devono (ovviamente) essere specificati i [punti di interesse](Glossario#punto-di-interesse) che lo coinvolgono. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
+Il contributor accede alla piattaforma con la necessità di richiedere l'inserimento di un nuovo itinerario nella piattaforma. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento. Il contributor richiede al sistema la creazione di un itinerario. Il sistema presenta al contributor il modulo contenente le informazioni per la creazione dell'itinerario richiesto: tra le informazioni devono (ovviamente) essere specificati i [punti di interesse](Glossario#punto-di-interesse) che lo coinvolgono. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
 
 **Validazione**
 
