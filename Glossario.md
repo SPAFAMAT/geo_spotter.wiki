@@ -41,7 +41,7 @@ Termine generico che rappresenta il software nella sua interezza.
 
 # Richiesta di aggiornamento
 ## Significato
-Richiesta fatta da un [contributor](ruoli#contributor).
+Richiesta di aggiornamento di un certo [contenuto[(#contenuto) fatta da un [contributor](ruoli#contributor) e inviata ad un [animatore](ruoli#animatore).
 * Sinonimi: sistema, software, portale.
 
 
