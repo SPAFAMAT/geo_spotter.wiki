@@ -1,3 +1,30 @@
+# Punto di Interesse
+## Significato
+Un punto di interesse è un punto, punto con delle coordinate, posizionato nella sezione di navigazione.
+
+## Sinonimi
+Nodo, Attrazione.
+
+# Su invito
+## Significato
+Attribuito ad un contest di contribuzione, indica che l'accesso a quel contest di contribuzione non è aperto a tutti.
+
+## Sinonimi
+Numero chiuso, accesso programmato.
+
+# Contenuto
+## Significato
+Qualsiasi entità all' interno della piattaforma. Un contenuto può essere aggiunto, rimosso o modificato.
+## Sinonimi
+Informazione, soggetto.
+### Esempio
+Punto di interesse, foto, recensione, ...
+
+# 
+## Significato
+## Sinonimi
+
+# ---
 # Punti Fiducia
 
 E' un punteggio assegnato a ogni [Contributor](ruoli#contributor) che mostra quando fidarsi di loro. 
@@ -8,9 +35,9 @@ Raggiunto un tot di punti, si può fare richiesta per diventare un [Contributor 
 Nella stesura dei requisiti, in termini di struttura grammaticale dei casi d'uso (sia nella versione base che dettagliata) è stata utilizzata la struttura: <soggetto> <azione> <complemento>, l'articolo affiancato al soggetto è sempre del tipo "la/il".
 
 ## Glossario
-* Punto di interesse: nodo, attrazione.
-* Su invito: per partecipare è necessario essere invitati. Non aperto a tutti.
-* Contenuto: qualsiasi contenuto all' interno dell' sistema come punto di interesse, comune, foto, descrizione e recensione.
+
+* S per partecipare è necessario essere invitati. Non aperto a tutti.
+* Contenuto: 
 * Sezione di navigazione: mappa
 * Sezione di aggiornamento: dove posso effettuare richieste di report o inserimento.
 * Barra di ricerca di un punto di interesse: dove è possibile ricercare un nodo per il suo nome.
