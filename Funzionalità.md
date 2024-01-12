@@ -24,7 +24,7 @@ Riportare in un caso d'uso solamente la sequenza principale, è utile in determi
 ## Interazione Contest di Contribuzione
 **Creazione**
 
-L' [animatore](ruoli#animatore) accede alla [piattaforma](Glossario#piattaforma) con la necessità di inserire un nuovo [contest di contribuzione](Glossario#contest-di-contribuzione). L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla [sezione di aggiornamento](Glossario#sezione-di-aggiornamento). Il sistema reindirizza l'animatore nella sezione di aggiornamento. L' animatore richiede al sistema la creazione di un contest di contribuzione. Il sistema presenta all'animatore un modulo contenente le informazioni per la creazione del contest richiesto. L'animatore riempe il modulo aggiungendo le informazioni richieste. Il sistema invia un messaggio di richiesta di adesione a tutti i soggetti coinvolti nel contest. L'animatore esce dalla piattaforma. I [contributors](ruoli#contributor) e/o [contributos autorizzati](ruoli#contributor-autorizzato) coinvolti ricevono la richiesta di adesione. I contributors e/o contributos autorizzati coinvolti accettano la richiesta di adesione. Il sistema riceve la risposta alla richiesta di adesione. Il sistema pubblica il contest di contribuzione nella piattaforma (alla prima risposta positiva).
+L' [animatore](ruoli#animatore) accede alla [piattaforma](Glossario#piattaforma) con la necessità di inserire un nuovo [contest di contribuzione](Glossario#contest-di-contribuzione). L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla [sezione di aggiornamento](Glossario#sezione-di-aggiornamento). Il sistema reindirizza l'animatore nella sezione di aggiornamento. L' animatore richiede al sistema la creazione di un contest di contribuzione. Il sistema presenta all'animatore il modulo contenente le informazioni per la creazione del contest richiesto. L'animatore riempe il modulo aggiungendo le informazioni richieste. Il sistema invia un messaggio di richiesta di adesione a tutti i soggetti coinvolti nel contest. L'animatore esce dalla piattaforma. I [contributors](ruoli#contributor) e/o [contributos autorizzati](ruoli#contributor-autorizzato) coinvolti ricevono la richiesta di adesione. I contributors e/o contributos autorizzati coinvolti accettano la richiesta di adesione. Il sistema riceve la risposta alla richiesta di adesione. Il sistema pubblica il contest di contribuzione nella piattaforma (alla prima risposta positiva).
 
 **Consultazione**
 
@@ -32,13 +32,36 @@ L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione
 
 **Conclusione e prodotti**
 
-Il sistema, allo scadere del tempo, rende "non visibile" il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
+Il sistema, allo scadere del tempo, rende _non visibile_ il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
 
 ## Interazione itinerario
-L'utente accede alla piattaforma con la necessità di visualizzare gli itinerari relativi a un certo comune. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente accede alla sezione di navigazione. 
 
-Il sistema reindirizza l'utente nella sezione di navigazione. L'utente ricerca nel sistema il comune della quale vuole visualizzare gli itinerari desiderati. Il sistema restituisce all' utente  tutti i punti di interesse relativi al comune richiesto. L'utente inserisce la richiesta di visualizzazione degli itinerari. Il sistema mostra all' utente tutti itinerari relativi alla comune desiderato. L'utente seleziona uno degli itinerari suggeriti e lo visualizza. Il sistema apre una pagina di dettaglio dell' itinerario selezionato mostrando informazioni come **Punti di Interesse coinvolti, durata dell' Itinerario e numero di utenti GeoSpotter che l'hanno percorso.** L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. L'utente ha anche la possibilità di inviare una segnalazione associata a quell' itinerario qualora riscontrasse delle informazioni incongrue. Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selezionato. L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio.
+**Creazione**
 
+Il contributor accede alla piattaforma con la necessità di richiedere l'inserimento di un nuovo itinerario nella piattaforma. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento.
+
+Il contributor richiede al sistema la creazione di un contest di contribuzione. Il sistema presenta al contributor il modulo contenente le informazioni per la creazione dell'itinerario richiesto: tra le informazioni devono (ovviamente) essere specificati i [punti di interesse](Glossario#punto-di-interesse) che lo coinvolgono. Il contributor riempe il modulo aggiungendo le informazioni richieste. Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
+
+**Validazione**
+Il curatore, riceve la richiesta di aggiornamento, la analizza consultando le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. Il sistema aggiunge l'itinerario alla piattaforma oggetto della richiesta.
+
+**Consultazione**
+
+L'utente inserisce nella barra di ricerca il punto di interesse che vuole visualizzare.
+Il sistema restituisce all' utente il punto di interesse richiesto. 
+
+L'utente seleziona il punto di interesse richiesto. 
+Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse.
+
+L'utente, sezione di visualizzazione di dettaglio del punto di interesse, richiede di visualizzare gli itinerari che coinvolgono quel dato punto.
+Il sistema mostra all' utente tutti itinerari relativi al punto di interesse.
+L'utente seleziona uno degli itinerari suggeriti.
+Il sistema apre una pagina di dettaglio dell' itinerario selezionato mostrando diverse informazioni*.
+
+L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. 
+Il sistema aggiorna il suo contenuto, revisionando i dati dell' itinerario selezionato. 
+
+L'utente, al termine della consultazione, chiude la finestra di dettaglio e intraprende il suo viaggio.
 ## Interazione Punto di Interesse
 L' [utente](ruoli#utente) accede alla piattaforma con la necessità di visualizzare un [punto di interesse](Glossario#punto-di-interesse). L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca della sezione di navigazione il nome del punto di interesse che vuole visualizzare. Il sistema restituisce all' utente il punto di interesse richiesto. L'utente accede alla sezione di dettaglio del punto di interesse, visualizzandone il contenuto. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente, al termine della consultazione, chiude la pagina di dettaglio del punto di interesse ricercato. Terminata la consultazione, l'utente esce dalla piattaforma.
 
