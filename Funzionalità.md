@@ -1,6 +1,7 @@
 # Quali funzionalità offre geo_spotter?
 GeoSpotter è una piattaforma che valorizza e digitalizza le varie località presenti nella penisola.
 Questa valorizzazione e digitalizzazione viene fatta attraverso il **caricamento**, **management**, e **consultazione** da parte degli utenti di contenuti di diverso tipo.
+In questa sezione verranno analizzate le **funzionalità offerte dal software**.
 
 ### Diversi livelli di dettaglio
 
@@ -8,16 +9,16 @@ Sotto verranno presentate le funzionalità, conosciute come **casi d'uso** che d
 Queste funzionalità sono state presentate in due formati diversi:
 
 * **Breve:**
-utile per capire che cosa fà il caso d'uso riportando solo la sequenza di successo.
+Utile per capire che cosa fà il caso d'uso riportando solo la sequenza principale. Comprensione intuitiva e poco dettagliata.
 
 * **Dettegliato:**
-utile per capire che cosa fà il caso d'uso riportando la sequenza di successo e tutte le sequenze alternative (eccezioni). 
+Utile per capire che cosa fà il caso d'uso riportando la sequenza di successo e tutte le sequenze alternative (eccezioni). Comprensione "meno" intuitiva del formato breve e più dettagliata.
 
 Questa distinzione è stata fatta per dare la possibilità di suddividere la lettura in due livelli di approfondimento. 
-Indipendentemente da quale tipo di formato si sceglie di leggere consiglio di consultare nella lettura [glossario](Glossario), che permetterà di comprendere, disambiguare (qualora si presentassero delle ambiguità) e conoscere al meglio la funzionalità (caso d'uso).
+Indipendentemente da quale tipo di formato si sceglie di leggere consiglio di consultare nella lettura [glossario](Glossario), che permetterà di comprendere, disambiguare (qualora si presentassero delle ambiguità) e conoscere al meglio la funzionalità (caso d'uso) che si stà leggendo.
 
 # Casi d'uso, formato breve
-Riportare solamente la sequenza principale di un caso d'uso è utile in determinati contesti per semplificare la documentazione e concentrarsi sugli aspetti fondamentali del comportamento del sistema. La sequenza principale rappresenta il flusso di eventi che si verificano tra l'attore e il sistema durante l'esecuzione del caso d'uso, senza includere dettagli o scenari alternativi.
+Riportare in un caso d'uso solamente la sequenza principale, è utile in determinati contesti per semplificare la documentazione e concentrarsi sugli aspetti fondamentali del comportamento del sistema. La sequenza principale rappresenta il flusso di eventi che si verificano tra l'attore e il sistema durante l'esecuzione del caso d'uso, senza includere dettagli o scenari alternativi.
 
 ## Interazione Contest di Contribuzione
 L'animatore accede alla piattaforma con la necessità di inserire un nuovo contest di contribuzione. L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla sezione di aggiornamento. 
