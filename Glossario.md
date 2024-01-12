@@ -15,7 +15,7 @@ Attribuito ad un contest di contribuzione, indica che l'accesso a quel contest d
 Qualsiasi entità all' interno della piattaforma. Un contenuto può essere aggiunto, rimosso o modificato.
 * Sinonimi: **informazione, soggetto**.
 ### Esempio
-Punto di interesse, foto, recensione, ...
+Punto di interesse, foto, recensione,  ...
 
 # Contest di contribuzione
 ## Significato
@@ -26,7 +26,7 @@ Ad un contest di contribuzione possono partecipare solamente le figure di contri
 
 # Sezione di aggiornamento
 ## Significato
-Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto).
+Sezione dell' applicazione dove è possibile richiedere, aggiungere o rimuovere [contenuti](#Contenuto), [contest di contribuzione] (#contest-di-contribuzione).
 * Sinonimi: sezione di contribuzione.
 
 # ---
