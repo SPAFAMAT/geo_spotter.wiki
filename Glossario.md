@@ -39,6 +39,11 @@ Sezione dell' applicazione dove è possibile visualizzare i vari [punti di inter
 Termine generico che rappresenta il software nella sua interezza.
 * Sinonimi: sistema, software, portale.
 
+# Richiesta di aggiornamento
+## Significato
+Richiesta fatta da un [contributor](ruoli#contributor).
+* Sinonimi: sistema, software, portale.
+
 
 
 # ---
