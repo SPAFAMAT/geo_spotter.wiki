@@ -3,7 +3,7 @@ GeoSpotter è una piattaforma che valorizza e digitalizza le varie località pre
 Questa valorizzazione e digitalizzazione viene fatta attraverso il **caricamento**, **management**, e **consultazione** da parte degli utenti di contenuti di diverso tipo.
 In questa sezione verranno analizzate le **funzionalità offerte dal software**.
 
-### Diversi livelli di dettaglio
+## Diversi livelli di dettaglio
 
 Sotto verranno presentate le funzionalità, conosciute come **casi d'uso** che descrivono quali funzionalità GeoSpotter offre.
 Queste funzionalità sono state presentate in due formati diversi:
@@ -11,7 +11,7 @@ Queste funzionalità sono state presentate in due formati diversi:
 * **Breve:**
 Utile per capire che cosa fà il caso d'uso riportando solo la sequenza principale. Comprensione intuitiva e poco dettagliata.
 
-* **Dettegliato:**
+* **Dattegliato:**
 Utile per capire che cosa fà il caso d'uso riportando la sequenza di successo e tutte le sequenze alternative (eccezioni). Comprensione "meno" intuitiva del formato breve e più dettagliata.
 
 Questa distinzione è stata fatta per dare la possibilità di suddividere la lettura in due livelli di approfondimento. 
