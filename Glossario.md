@@ -2,20 +2,20 @@
 ## Significato
 Un punto di interesse è un punto, punto con delle coordinate, posizionato nella sezione di navigazione.
 
-## Sinonimi
+* Sinonimi
 Nodo, Attrazione.
 
 # Su invito
 ## Significato
 Attribuito ad un contest di contribuzione, indica che l'accesso a quel contest di contribuzione non è aperto a tutti.
 
-## Sinonimi
+* Sinonimi
 Numero chiuso, accesso programmato.
 
 # Contenuto
 ## Significato
 Qualsiasi entità all' interno della piattaforma. Un contenuto può essere aggiunto, rimosso o modificato.
-## Sinonimi
+* Sinonimi
 Informazione, soggetto.
 ### Esempio
 Punto di interesse, foto, recensione, ...
