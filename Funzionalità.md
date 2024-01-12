@@ -8,10 +8,10 @@ In questa sezione verranno analizzate le **funzionalità offerte dal software**.
 Sotto verranno presentate le funzionalità, conosciute come **casi d'uso** che descrivono quali funzionalità GeoSpotter offre.
 Queste funzionalità sono state presentate in due formati diversi:
 
-* **Breve:**
+* **Breve:**<br/>
 Utile per capire che cosa fà il caso d'uso riportando solo la sequenza principale. Comprensione intuitiva e poco dettagliata.
 
-* **Dattegliato:**
+* **Dattegliato:**<br/>
 Utile per capire che cosa fà il caso d'uso riportando la sequenza di successo e tutte le sequenze alternative (eccezioni). Comprensione "meno" intuitiva del formato breve e più dettagliata.
 
 Questa distinzione è stata fatta per dare la possibilità di suddividere la lettura in due livelli di approfondimento. 
@@ -22,43 +22,35 @@ Indipendentemente da quale tipo di formato si sceglie di leggere consiglio di co
 Riportare in un caso d'uso solamente la sequenza principale, è utile in determinati contesti per semplificare la documentazione e concentrarsi sugli aspetti fondamentali del comportamento del sistema. La sequenza principale rappresenta il flusso di eventi che si verificano tra l'attore e il sistema durante l'esecuzione del caso d'uso, senza includere dettagli o scenari alternativi.
 
 ## Interazione Contest di Contribuzione
-**Creazione**
-
+**Creazione** <br/>
 L' [animatore](ruoli#animatore) accede alla [piattaforma](Glossario#piattaforma) con la necessità di inserire un nuovo [contest di contribuzione](Glossario#contest-di-contribuzione). L'animatore inserisce le sue credenziali. Il sistema restituisce la sessione all' animatore. L'animatore accede alla [sezione di aggiornamento](Glossario#sezione-di-aggiornamento). Il sistema reindirizza l'animatore nella sezione di aggiornamento. L' animatore richiede al sistema la creazione di un contest di contribuzione. Il sistema presenta all'animatore il modulo contenente le informazioni per la creazione del contest richiesto. L'animatore riempe il modulo aggiungendo le informazioni richieste. Il sistema invia un messaggio di richiesta di adesione a tutti i soggetti coinvolti nel contest. L'animatore esce dalla piattaforma. I [contributors](ruoli#contributor) e/o [contributos autorizzati](ruoli#contributor-autorizzato) coinvolti ricevono la richiesta di adesione. I contributors e/o contributos autorizzati coinvolti accettano la richiesta di adesione. Il sistema riceve la risposta alla richiesta di adesione. Il sistema pubblica il contest di contribuzione nella piattaforma (alla prima risposta positiva).
 
 **Consultazione** <br/>
 L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione di navigazione](Glossario#sezione-di-navigazione). Il sistema reindirizza l'utente nella sezione di navigazione. L'utente seleziona il contest di contribuzione. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del contest di contribuzione. L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa. Terminata la consultazione, l'utente esce dalla piattaforma.
 
-**Conclusione e prodotti**
-
+**Conclusione e prodotti** <br/>
 Il sistema, allo scadere del tempo, rende _non visibile_ il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
 
 ## Interazione itinerario
 
-**Creazione**
-
+**Creazione** <br/>
 Il contributor accede alla piattaforma con la necessità di richiedere l'inserimento di un nuovo itinerario nella piattaforma. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento. Il contributor richiede al sistema la creazione di un itinerario. Il sistema presenta al contributor il modulo contenente le informazioni per la creazione dell'itinerario richiesto: tra le informazioni devono (ovviamente) essere specificati i [punti di interesse](Glossario#punto-di-interesse) che lo coinvolgono. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
 
-**Validazione**
-
+**Validazione** <br/>
 Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. Il sistema aggiunge l'itinerario oggetto della richiesta alla piattaforma.
 
-**Consultazione**
-
+**Consultazione** <br/>
 L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione di navigazione](Glossario#sezione-di-navigazione). Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare.
 Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse richiesto. L'utente, nella sezione di visualizzazione di dettaglio del punto di interesse, richiede di visualizzare gli itinerari che coinvolgono quel dato punto. Il sistema mostra all' utente i vari itinerari relativi al punto di interesse richiesto. L'utente seleziona uno specifico itinerario. Il sistema apre una pagina di dettaglio dell' itinerario selezionato. L'utente comunica al sistema che intraprenderà il percorso definito dall' itinerario. Terminata la consultazione, l'utente esce dalla piattaforma e intraprende il suo viaggio. 
 
-**Conclusione e prodotti**
-
+**Conclusione e prodotti** <br/>
 Il sistema aggiorna i contenuti dell'itinerario.
 
 ## Interazione mappa
-**Consultazione**
-
+**Consultazione** <br/>
 L' utente accede alla piattaforma con la necessità di visualizzare un punto di interesse relativo ad un certo comune. L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente accede alla sezione di dettaglio del punto di interesse. L'utente
 
-**Conclusione e prodotti**
-
+**Conclusione e prodotti** <br/>
 L'utente, terminata la consultazione, chiude la pagina di dettaglio del punto di interesse e esce dall' applicazione.
 
 
