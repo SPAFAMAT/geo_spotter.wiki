@@ -23,7 +23,9 @@ Ruolo associato ad un utente base. Non è da cosiderarsi un vero e proprio ruolo
 
 ## Utente Autenticato
 
-Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere [materiali](Glossario#materiale) a vari [contenuti](Glossario#contenuto) presenti nella piattaforma.
+Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 0 e 49.
+
+Ha la possibilità di aggiungere [materiali](Glossario#materiale) a vari [contenuti](Glossario#contenuto) presenti nella piattaforma.
 
 ## Contributor
 
