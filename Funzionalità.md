@@ -112,14 +112,15 @@ L'utente autenticato inserisce e/o carica i materiali e invia il messaggio di in
 Il sistema riceve il messaggio e aggiorna i materiali relativi al punto di interesse selezionato.
 
 ## Effettua ricorso
--Lo toglierei, forzato e poco utile ai fini del progetto-
+TODO
 
 ## Cambio livello utente
--
+TODO
 
 # Casi d'uso, formato dettagliato
-## Interagisci nodo
-## Effettua ricorso
-...
+
+## Interazione Contest di Contribuzione
+
+
 # Diagramma dei casi d'uso
 ... **HREF*** ...
