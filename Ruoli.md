@@ -8,21 +8,22 @@ GeoSpotter è da considerarsi come una piattaforma (in termini di privilegi) **m
 **Curatore, il ruolo esclusivo** <br/>
 L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite upranking) è il ruolo di curatore. Si assume che i curatori (essendo un ruolo molto delicato) vengano incaricati direttamente dalla/dalle figure interne all' organizzazione. 
 
-| |Visualizzazione|Inserire materiale|Richiedere inserimento|Richiedere eliminazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare contenuti|
-|:-------------------------------------------------:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|-|-|-|
-|[Utente](#utente)                                  |       👍      |      -           |         -         |    -     |         -        |-|-|-|
-|[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
-|[Contributor](#contributor)                        |       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
-|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
-|[Animatore](#animatore)                            |       👍      |      👍           |         👍         |    👍     |         👍        |👍|👍|-|
-|[Curatore](#curatore)                              |       👍      |      👍           |         👍         |    👍     |         👍        |👍|-|👍|
+| |Punteggio|Visualizzazione|Inserire materiale|Richiedere inserimento|Richiedere eliminazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare contenuti|
+|:-------------------------------------------------:|:---:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|-|-|-|
+|[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |-|-|-|
+|[Utente Autenticato](#utente-autenticato)          |0-19|       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
+|[Contributor](#contributor)                        |19-199|       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
+|[Contributor Autorizzato](#contributor-autorizzato)|200-499|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
+|[Animatore](#animatore)                            |500+|       👍      |      👍           |         👍         |    👍     |         👍        |👍|👍|-|
+|[Curatore](#curatore)                              |-|       👍      |      👍           |         👍         |    👍     |         👍        |👍|-|👍|
+
 ## Utente
 
-E' colui che visita il sito senza aver fatto il login.
+Ruolo associato ad un utente base. Non è da cosiderarsi un vero e proprio ruolo, è un utente senza autenticazione.
 
 ## Utente Autenticato
 
-E' colui che visita il sito dopo essersi autenticato con le sue credenziali.
+Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere materiali 
 
 ### Come diventarlo
 
