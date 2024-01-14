@@ -11,10 +11,10 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 | |Punteggio|Visualizzazione|Inserire materiale|Richiedere inserimento|Richiedere eliminazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare contenuti|
 |:-------------------------------------------------:|:---:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|-|-|-|
 |[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |-|-|-|
-|[Utente Autenticato](#utente-autenticato)          |0-19|       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
-|[Contributor](#contributor)                        |19-199|       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
-|[Contributor Autorizzato](#contributor-autorizzato)|200-499|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
-|[Animatore](#animatore)                            |500+|       👍      |      👍           |         👍         |    👍     |         👍        |👍|👍|-|
+|[Utente Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
+|[Contributor](#contributor)                        |50-199|       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
+|[Contributor Autorizzato](#contributor-autorizzato)|200-799|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
+|[Animatore](#animatore)                            |800+|       👍      |      👍           |         👍         |    👍     |         👍        |👍|👍|-|
 |[Curatore](#curatore)                              |-|       👍      |      👍           |         👍         |    👍     |         👍        |👍|-|👍|
 
 ## Utente
@@ -23,7 +23,7 @@ Ruolo associato ad un utente base. Non è da cosiderarsi un vero e proprio ruolo
 
 ## Utente Autenticato
 
-Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere materiali 
+Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere [materiali](Glossario#materiale)
 
 ### Come diventarlo
 
