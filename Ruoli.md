@@ -28,18 +28,23 @@ Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere [mate
 ## Contributor
 
 Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 50 e 199.
+
 Rispetto al ruolo discendente (Utente Autenticato), ha la possibilità di effettuare richieste di aggiornamento ed eliminazione di contenuti nella piattaforma. Le richieste dovranno poi essere accettate (o rifiutate) da un [Curatore](#curatore).
 
 ## Contributor Autorizzato
 
 Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 200 e 799.
-Rispetto al ruolo discendente (Contributor), ha la possibilità di inserire ed eliminare contenuti nella piattaforma. Non ha bisogno del consenso (o dissenzo) di un [Curatore](#curatore) per effettuare le sue operazioni.
+
+Rispetto al ruolo discendente (Contributor), ha la possibilità di inserire ed eliminare contenuti nella piattaforma. 
+Non ha bisogno del consenso (o dissenzo) di un [Curatore](#curatore) per effettuare le sue operazioni.
+
 Qualora questo ruolo, data la sua grande libertà, impieghi scorrettamente il suo potere nella piattaforma, può intervenire un Curatore ad eliminare e regolare i contenuti da esso aggiunti/eliminati.
 
 ## Animatore
 
 Ruolo associato ad un utente autenticato possessore di un punteggio di 800 o più.
-Rispetto al ruolo precedente (Contributor Autorizzato), ha la possibilità di organizzare e aggiungere alla piattaforma dei contest di contribuzione.
+
+Rispetto al ruolo discendente(Contributor Autorizzato), ha la possibilità di organizzare e aggiungere alla piattaforma dei contest di contribuzione.
 
 
 ## Curatore
