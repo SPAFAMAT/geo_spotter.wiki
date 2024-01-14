@@ -23,44 +23,31 @@ Ruolo associato ad un utente base. Non è da cosiderarsi un vero e proprio ruolo
 
 ## Utente Autenticato
 
-Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere [materiali](Glossario#materiale)
-
-### Come diventarlo
-
-Basta concludere il processo di registrazione al sito.
+Ruolo associato ad un utente autenticato. Ha la possibilità di aggiungere [materiali](Glossario#materiale) a vari [contenuti](Glossario#contenuto) presenti nella piattaforma.
 
 ## Contributor
 
-E' colui che **contribuisce** alla piattaforma creando proposte di aggiunta di nuovi contenuti che dovranno poi essere accettate da un [Curatore](#curatore).
-
-### Come diventarlo
-
-Non lo si diventa ma si nasce.
+Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 50 e 199.
+Rispetto al ruolo precedente (Utente Autenticato), ha la possibilità di effettuare richieste di aggiornamento ed eliminazione di contenuti nella piattaforma. Le richieste dovranno poi essere accettate (o rifiutate) da un [Curatore](#curatore).
 
 ## Contributor Autorizzato
 
-Stesso ruolo del [Contributor](#contributor), l'unica differenza è che salta il processo di accettazione delle proposte.
-
-### Come diventarlo
-
-Dopo aver guadagnato abbastanza "[punti fiducia](glossary.md#punti-fiducia)" contribuendo al sito, si può far richiesta per diventare [Contributor Autorizzato](#contributor-autorizzato).
-
-## Curatore
-
-E' colui che colui che "cura" i contenuti del sito, accettando o respingendo proposte e moderando il sito.
-
-### Come diventarlo
-
-Lo si nasce.
+Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 200 e 799.
+Rispetto al ruolo precedente (Contributor), ha la possibilità di inserire ed eliminare contenuti nella piattaforma. Non richiede il consenso (o dissenzo) di un [Curatore](#curatore)..
 
 ## Animatore
 
-E' colui che crea contest o altri eventi per cercare di tenere animato il sito.
+Ruolo associato ad un utente autenticato possessore di un punteggio di 800 o più.
+Rispetto al ruolo precedente (Contributor Autorizzato), ha la possibilità di organizzare e aggiungere alla piattaforma dei contest di contribuzione.
 
-### Come diventarlo
 
-Lo si nasce
+## Curatore
 
+Ruolo associato a quel colui che "cura" i contenuti del sito, accettando o respingendo proposte fatte da contributor e moderando (nella sua interezza) il sito.
+Il ruolo di Curatore è da intendersi come una sovrapposizione con il ruolo di Gestore della Piattaforma.
+
+Non è possibile diventare contributor: la piattaforma arruola _dietro le quinte_ dei Curatori (persone fidate) che si occuperanno delle loro manzioni.
+ 
 # Altri attori
 
 ## Social Media Manager
