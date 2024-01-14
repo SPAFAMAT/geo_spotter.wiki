@@ -79,29 +79,11 @@ Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni ogg
 **Conclusione e prodotti** <br/>
 Il sistema aggiunge l'itinerario oggetto della richiesta alla piattaforma.
 
-L'utente inserisce le sue credenziali.
-Il sistema restituisce la sessione all' utente.
-
-L'utente ricerca nella piattaforma un contenuto.
-Il sistema restituisce all' utente il contenuto desiderato.
-L'utente consulta il contenuto e rileva delle inadeguatezze riguardo esso.
-L'utente seleziona la sezione di aggiornamento relativa a quel dato contenuto.
-Il sistema mostra le possibili richieste effettuabili sul contenuto selezionato.
-L'utente sceglie una richiesta specifica.
-L'utente compila il modulo della richiesta e la invia.
-Il sistema inoltra la richiesta ad un curatore.
-Il curatore accetta la richiesta.
-Il sistema aggiorna il suo contenuto, apportando la modifica richiesta dall' utente._
-
-
 ## Effettua ricorso
-_Un utente, dopo aver inviato una richiesta di aggiornamento, gli viene restituita da un Curatore una risposta negativa alla richiesta da lui fatta.
-L'utente può quindi riformulare la richiesta di aggiornamento, in visione delle informazioni fornite dal curatore, e inviarla nuovamente.
-Il Curatore si occupa di accettare o rifiutare la nuova richiesta di aggiornamento._
+-
 
 ## Cambio livello utente
-_Un utente esegue un azione di aiuto alla gestione del sistema. Il sistema incrementa il punteggio dell'utente.
-L'utente ha punteggio a sufficienza per accedere al livello utente successivo._
+-
 
 
 # Casi d'uso, formato dettagliato
