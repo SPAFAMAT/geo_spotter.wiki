@@ -16,7 +16,7 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 |[Contributor Autorizzato](#contributor-autorizzato)|200-799|       👍      |      👍           |         👍         |    👍     |         👍        | 
  👍 | - | - |
 |[Animatore](#animatore)                            |800+|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 | 👍 | - |
-|[Curatore](#curatore)                              |-|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 | - | 👍 |
+|[Curatore](#curatore)                              |-|       👍      |      👍           |         👍         |    👍     |         👍        |  👍   | - | 👍 |
 
 ## Utente
 
