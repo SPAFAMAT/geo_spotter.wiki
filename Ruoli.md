@@ -49,10 +49,10 @@ Rispetto al ruolo discendente(Contributor Autorizzato), ha la possibilità di or
 
 ## Curatore
 
-Ruolo associato a quel colui che "cura" i contenuti del sito, accettando o respingendo proposte fatte da contributor e moderando (nella sua interezza) il sito.
+Ruolo associato a quel colui che "cura" i contenuti del sito, accettando o respingendo proposte fatte da Contributor e moderando (nella sua interezza) il contenuto della piattaforma.
 Il ruolo di Curatore è da intendersi come una sovrapposizione con il ruolo di Gestore della Piattaforma.
 
-Non è possibile diventare contributor: la piattaforma arruola _dietro le quinte_ dei Curatori (persone fidate) che si occuperanno delle loro manzioni.
+Non è possibile diventare Curatore: la piattaforma arruola _dietro le quinte_ dei Curatori (persone fidate) che si occuperanno delle loro manzioni.
  
 # Altri attori
 
