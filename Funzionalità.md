@@ -95,7 +95,7 @@ Il sistema elimina il contenuto richiesto dalla piattaforma.
 
 
 ## Esecuzione report
-[utente](Ruoli#utente) accede alla alla piattaforma con la necessità di eliminare un certo contenuto presente nella piattaforma. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione al [cotributor autorizzato](Ruoli#contributor-autorizzato). Il contributor autorizzato accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza il contributor autorizzato alla sezione di reportistica. Il contributor autorizzato seleziona il tipo di contenuto che desidera eliminare. Il sistema reindirizza il contributor autorizzato alla pagina di dettaglio dell' aggiornamento riguardo il contenuto richiesto.
+L'[utente](Ruoli#utente) accede alla alla piattaforma con la necessità di eliminare un certo contenuto presente nella piattaforma. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione al [cotributor autorizzato](Ruoli#contributor-autorizzato). Il contributor autorizzato accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza il contributor autorizzato alla sezione di reportistica. Il contributor autorizzato seleziona il tipo di contenuto che desidera eliminare. Il sistema reindirizza il contributor autorizzato alla pagina di dettaglio dell' aggiornamento riguardo il contenuto richiesto.
 
 **Creazione** <br/>
 Il sistema presenta al contributor autorizzato il modulo contenente le informazioni per l' eliminazione del contenuto desiderato. Il contributor autorizzato riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor autorizzato esce dalla piattaforma. I
@@ -104,7 +104,7 @@ Il sistema presenta al contributor autorizzato il modulo contenente le informazi
 Il sistema elimina automaticamente il suo contenuto dalla piattaforma.
 
 ## Effettua ricorso
-<script>console.log("ciao")</script>
+-Lo toglierei, forzato e poco utile ai fini del progetto-
 
 ## Cambio livello utente
 -
