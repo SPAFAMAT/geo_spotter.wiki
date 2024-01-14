@@ -10,8 +10,8 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 
 | |Punteggio|Visualizzazione|Inserire materiale|Richiedere inserimento contenuti|Richiedere eliminazione contenuti|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare contenuti richiesti|
 |:-------------------------------------------------:|:---:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|:--:|:--:|:--:|
-|[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |   -    |   -   |   -   |
-|[Utente Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        | - | - | - | - |
+|[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |   -    |   -   |   -   | - |
+|[Utente Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        | - | - | - | - |  - |
 |[Contributor](#contributor)                        |50-199|       👍      |      👍         |         👍         |   👍     |         -        | - | - | - |
 |[Contributor Autorizzato](#contributor-autorizzato)|200-799|       👍      |      👍           |         👍         |    👍     |         👍        | 
  👍 | - | - |
