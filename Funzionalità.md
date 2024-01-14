@@ -103,14 +103,19 @@ Il sistema presenta al contributor autorizzato il modulo contenente le informazi
 **Conclusione e prodotti** <br/>
 Il sistema elimina automaticamente il suo contenuto dalla piattaforma.
 
+## Inserisci materiale
+L'[utente](Ruoli#utente) accede alla piattaforma con la necessità di aggiungere materiali ad un certo punto di interesse. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all'[utente (autenticato)](Ruoli#utente-autenticato). L'utente autenticato accede alla [sezione di aggiornamento](Glossario#sezione-di-aggiornamento). Il sistema reindirizza l'utente autenticato alla sezione di aggiornamento.
+
+L'utente autenticato seleziona ricerca e seleziona il punto di interesse alla quale desidera aggiungere nuovi materiali. Il sistema reindirizza l'utente autenticato alla pagina di dettaglio del punto d'interesse desiderato.
+L'utente autenticato inserisce e/o carica i materiali e invia il messaggio di inserimento al sistema.
+
+Il sistema riceve il messaggio e aggiorna i materiali relativi al punto di interesse selezionato.
+
 ## Effettua ricorso
 -Lo toglierei, forzato e poco utile ai fini del progetto-
 
 ## Cambio livello utente
 -
-
-## Inserisci materiale
-
 
 # Casi d'uso, formato dettagliato
 ## Interagisci nodo
