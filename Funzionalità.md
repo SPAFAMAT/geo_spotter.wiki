@@ -61,7 +61,7 @@ Il contributor autorizzato accede alla alla piattaforma con la necessità di com
 Il sistema presenta al contributor autorizzato il modulo contenente le informazioni per l' aggiornamento del contenuto desiderato. Il contributor autorizzato riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor autorizzato esce dalla piattaforma. I
 
 **Conclusione e prodotti** <br/>
-Il sistema aggiorna automaticamente il suo contenuto, considerando l'aggiornamento fatto.
+Il sistema aggiorna automaticamente il suo contenuto.
 
 ## Richiesta aggiornamento
 
@@ -77,7 +77,13 @@ Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruo
 Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. 
 
 **Conclusione e prodotti** <br/>
-Il sistema aggiunge l'itinerario oggetto della richiesta alla piattaforma.
+Il sistema aggiunge il contenuto richiesto.
+
+## Richiesta report
+L'utente accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente accede alla sezione di . Il sistema reindirizza il contributor alla sezione di aggiornamento. Il contributor seleziona il tipo di contenuto della quale desidera richiedere un aggiornamento. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta dell' aggiornamento riguardo il contenuto desiderato.
+
+## Esecuzione report
+-
 
 ## Effettua ricorso
 -
