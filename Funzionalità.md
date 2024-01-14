@@ -122,6 +122,12 @@ TODO
 ## Interazione Contest di Contribuzione
 
 ### Attori coinvolti
+* [Contributor](Ruoli#contributor)
+* [Contributor Autorizzato](Ruoli#contributor-autorizzato)
+* [Utente](Ruoli#utente)
+* [Animatore](Ruoli#animatore)
+* Database
+* Tempo
 
 ### Pre-Condizioni
 
