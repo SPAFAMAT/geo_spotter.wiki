@@ -46,8 +46,8 @@ Richiesta di aggiornamento di un certo [contenuto](#contenuto) o itinerario fatt
 
 # Materiale
 Materiali relativi ad un certo [contenuto](#contenuto).
-* Sinonimi:
-##Esempio
+
+## Esempio
 Foto, recensioni, ...
 
 # Punteggio
