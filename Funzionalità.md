@@ -80,7 +80,7 @@ Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni ogg
 Il sistema aggiunge il contenuto richiesto.
 
 ## Richiesta report
-L'utente accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'utente accede alla sezione di . Il sistema reindirizza il contributor alla sezione di aggiornamento. Il contributor seleziona il tipo di contenuto della quale desidera richiedere un aggiornamento. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta dell' aggiornamento riguardo il contenuto desiderato.
+L'[utente](Ruoli#utente) accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'[utente](Ruoli#utente-autenticato)accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza l'utente alla sezione di reportistica. L'utente seleziona il tipo di contenuto della quale desidera richiedere un' eliminazione. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta di eliminazione relativa al contenuto desiderato.
 
 ## Esecuzione report
 -
