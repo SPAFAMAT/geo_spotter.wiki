@@ -119,7 +119,7 @@ TODO
 
 # Casi d'uso, formato dettagliato
 
-## Interazione Contest di Contribuzione
+## [Interazione Contest di Contribuzione](Funzionalità#interazione-contest-di-contribuzione)
 
 
 # Diagramma dei casi d'uso
