@@ -34,7 +34,7 @@ Il sistema, allo scadere del tempo, rende _non visibile_ il contest di contribuz
 ## Interazione itinerario
 
 **Creazione** <br/>
-Il contributor accede alla piattaforma con la necessità di richiedere l'inserimento di un nuovo itinerario nella piattaforma. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento. Il contributor richiede al sistema la creazione di un itinerario. Il sistema presenta al contributor il modulo contenente le informazioni per la creazione dell'itinerario richiesto: tra le informazioni devono (ovviamente) essere specificati i [punti di interesse](Glossario#punto-di-interesse) che lo coinvolgono. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
+L' [utente](ruoli#utente) accede alla piattaforma con la necessità di richiedere l'inserimento di un nuovo itinerario nella piattaforma. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione al [contributor](ruoli#contributor). Il contributor accede alla sezione di aggiornamento. Il contributor richiede al sistema la creazione di un itinerario. Il sistema presenta al contributor il modulo contenente le informazioni per la creazione dell'itinerario richiesto: tra le informazioni devono (ovviamente) essere specificati i [punti di interesse](Glossario#punto-di-interesse) che lo coinvolgono. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
 
 **Validazione** <br/>
 Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. Il sistema aggiunge l'itinerario oggetto della richiesta alla piattaforma.
@@ -55,7 +55,7 @@ L'utente, terminata la consultazione relativa ai punti di interesse, chiude la p
 
 ## Esecuzione aggiornamento
 
-Il contributor autorizzato accede alla alla piattaforma con la necessità di compiere un aggiornamento riguardo un certo contenuto. Il contributor autorizzato inserisce le sue credenziali. Il sistema restituisce la sessione al contributor autorizzato. Il contributor autorizzato accede alla sezione di aggiornamento. Il sistema reindirizza il contributor autorizzato alla sezione di aggiornamento. Il contributor autorizzato seleziona il tipo di contenuto che desidera aggiornare. Il sistema reindirizza il contributor autorizzato alla pagina di dettaglio dell' aggiornamento riguardo il contenuto richiesto.
+L' [utente](ruoli#utente) accede alla alla piattaforma con la necessità di compiere un aggiornamento riguardo un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione al [contributor autorizzato](ruoli#contributor-autorizzato). Il contributor autorizzato accede alla sezione di aggiornamento. Il sistema reindirizza il contributor autorizzato alla sezione di aggiornamento. Il contributor autorizzato seleziona il tipo di contenuto che desidera aggiornare. Il sistema reindirizza il contributor autorizzato alla pagina di dettaglio dell' aggiornamento riguardo il contenuto richiesto.
 
 **Creazione** <br/>
 Il sistema presenta al contributor autorizzato il modulo contenente le informazioni per l' aggiornamento del contenuto desiderato. Il contributor autorizzato riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor autorizzato esce dalla piattaforma. I
@@ -64,7 +64,7 @@ Il sistema presenta al contributor autorizzato il modulo contenente le informazi
 Il sistema aggiorna automaticamente il suo contenuto nella piattaforma.
 
 ## Richiesta aggiornamento
-Il contributor accede alla alla piattaforma con la necessità di richiedere un aggiornamento riguardo un certo contenuto. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento. Il sistema reindirizza il contributor alla sezione di aggiornamento. Il contributor seleziona il tipo di contenuto della quale desidera richiedere un aggiornamento. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta dell' aggiornamento riguardo il contenuto desiderato.
+L'[utente](ruoli#utente) accede alla alla piattaforma con la necessità di richiedere un aggiornamento riguardo un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione al [contributor](ruoli#contributor). Il contributor accede alla sezione di aggiornamento. Il sistema reindirizza il contributor alla sezione di aggiornamento. Il contributor seleziona il tipo di contenuto della quale desidera richiedere un aggiornamento. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta dell' aggiornamento riguardo il contenuto desiderato.
 
 **Creazione** <br/>
 Il sistema presenta al contributor il modulo contenente le informazioni per la richiesta dell' aggiornamento del contenuto desiderato. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. I
@@ -79,7 +79,7 @@ Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni ogg
 Il sistema aggiunge il contenuto richiesto nella piattaforma.
 
 ## Richiesta report
-L'[utente](Ruoli#utente) accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'[utente](Ruoli#utente-autenticato) accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza l'utente alla sezione di reportistica. L'utente seleziona il tipo di contenuto della quale desidera richiedere un' eliminazione. Il sistema reindirizza l'utente alla pagina di dettaglio della richiesta di eliminazione relativa al contenuto desiderato.
+L'[utente](Ruoli#utente) accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all'[utente](Ruoli#utente-autenticato). L'utente accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza l'utente alla sezione di reportistica. L'utente seleziona il tipo di contenuto della quale desidera richiedere un' eliminazione. Il sistema reindirizza l'utente alla pagina di dettaglio della richiesta di eliminazione relativa al contenuto desiderato.
 
 **Creazione** <br/>
 Il sistema presenta all'utente il modulo contenente le informazioni per la richiesta dell' aggiornamento del contenuto desiderato. L'utente riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. L'utente esce dalla piattaforma. I
