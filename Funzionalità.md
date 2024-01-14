@@ -48,17 +48,36 @@ Il sistema aggiorna i contenuti dell'itinerario.
 
 ## Interazione mappa
 **Consultazione** <br/>
-L' utente accede alla piattaforma con la necessità di visualizzare un punto di interesse relativo ad un certo comune. L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente accede alla sezione di dettaglio del punto di interesse. L'utente
+L' utente accede alla piattaforma con la necessità di visualizzare informazioni relative a vari punti di interesse. L'utente accede alla sezione di navigazione. Il sistema reindirizza l'utente nella sezione di navigazione. L'utente inserisce nella barra di ricerca o seleziona il punto di interesse che vuole visualizzare. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del punto di interesse. L'utente accede alla sezione di dettaglio del punto di interesse.
 
 **Conclusione e prodotti** <br/>
-L'utente, terminata la consultazione, chiude la pagina di dettaglio del punto di interesse e esce dall' applicazione.
-
+L'utente, terminata la consultazione relativa ai punti di interesse, chiude la pagina di dettaglio del punto di interesse e esce dall' applicazione.
 
 ## Esecuzione aggiornamento
-Il contributor autorizzato accede alla alla piattaforma con la necessità di eseguire un aggiornamento riguardo un certo contenuto. Il contributor autorizzato inserisce le sue credenziali. Il sistema restituisce la sessione al contributor autorizzato. Il contributor autorizzato accede alla sezione di inserimento. 
+
+Il contributor autorizzato accede alla alla piattaforma con la necessità di compiere un aggiornamento riguardo un certo contenuto. Il contributor autorizzato inserisce le sue credenziali. Il sistema restituisce la sessione al contributor autorizzato. Il contributor autorizzato accede alla sezione di aggiornamento. Il sistema reindirizza il contributor autorizzato alla sezione di aggiornamento. Il contributor autorizzato seleziona il tipo di contenuto che desidera aggiornare. Il sistema reindirizza il contributor autorizzato alla pagina di dettaglio dell' aggiornamento riguardo il contenuto richiesto.
+
+**Creazione** <br/>
+Il sistema presenta al contributor autorizzato il modulo contenente le informazioni per l' aggiornamento del contenuto desiderato. Il contributor autorizzato riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor autorizzato esce dalla piattaforma. I
+
+**Conclusione e prodotti** <br/>
+Il sistema aggiorna automaticamente il suo contenuto, considerando l'aggiornamento fatto.
 
 ## Richiesta aggiornamento
-_L'utente accede alla piattaforma.
+
+Il contributor accede alla alla piattaforma con la necessità di richiedere un aggiornamento riguardo un certo contenuto. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento. Il sistema reindirizza il contributor alla sezione di aggiornamento. Il contributor seleziona il tipo di contenuto della quale desidera richiedere un aggiornamento. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta dell' aggiornamento riguardo il contenuto desiderato.
+
+**Creazione** <br/>
+Il sistema presenta al contributor il modulo contenente le informazioni per la richiesta dell' aggiornamento del contenuto desiderato. Il contributor riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor esce dalla piattaforma. I
+
+**Richiesta** <br/>
+Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruoli#curatore).
+
+**Validazione** <br/>
+Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. 
+
+**Conclusione e prodotti** <br/>
+Il sistema aggiunge l'itinerario oggetto della richiesta alla piattaforma.
 
 L'utente inserisce le sue credenziali.
 Il sistema restituisce la sessione all' utente.
