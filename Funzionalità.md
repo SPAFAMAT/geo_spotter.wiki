@@ -61,10 +61,9 @@ Il contributor autorizzato accede alla alla piattaforma con la necessità di com
 Il sistema presenta al contributor autorizzato il modulo contenente le informazioni per l' aggiornamento del contenuto desiderato. Il contributor autorizzato riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor autorizzato esce dalla piattaforma. I
 
 **Conclusione e prodotti** <br/>
-Il sistema aggiorna automaticamente il suo contenuto.
+Il sistema aggiorna automaticamente il suo contenuto nella piattaforma.
 
 ## Richiesta aggiornamento
-
 Il contributor accede alla alla piattaforma con la necessità di richiedere un aggiornamento riguardo un certo contenuto. Il contributor inserisce le sue credenziali. Il sistema restituisce la sessione al contributor. Il contributor accede alla sezione di aggiornamento. Il sistema reindirizza il contributor alla sezione di aggiornamento. Il contributor seleziona il tipo di contenuto della quale desidera richiedere un aggiornamento. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta dell' aggiornamento riguardo il contenuto desiderato.
 
 **Creazione** <br/>
@@ -77,16 +76,35 @@ Il sistema invia un messaggio di richiesta di aggiornamento ad un [curatore](Ruo
 Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di aggiornamento. 
 
 **Conclusione e prodotti** <br/>
-Il sistema aggiunge il contenuto richiesto.
+Il sistema aggiunge il contenuto richiesto nella piattaforma.
 
 ## Richiesta report
-L'[utente](Ruoli#utente) accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'[utente](Ruoli#utente-autenticato)accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza l'utente alla sezione di reportistica. L'utente seleziona il tipo di contenuto della quale desidera richiedere un' eliminazione. Il sistema reindirizza il contributor alla pagina di dettaglio della richiesta di eliminazione relativa al contenuto desiderato.
+L'[utente](Ruoli#utente) accede alla piattaforma con la necessità di richiedere l'eliminazione di un certo contenuto. L'utente inserisce le sue credenziali. Il sistema restituisce la sessione all' utente. L'[utente](Ruoli#utente-autenticato) accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza l'utente alla sezione di reportistica. L'utente seleziona il tipo di contenuto della quale desidera richiedere un' eliminazione. Il sistema reindirizza l'utente alla pagina di dettaglio della richiesta di eliminazione relativa al contenuto desiderato.
+
+**Creazione** <br/>
+Il sistema presenta all'utente il modulo contenente le informazioni per la richiesta dell' aggiornamento del contenuto desiderato. L'utente riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. L'utente esce dalla piattaforma. I
+
+**Richiesta** <br/>
+Il sistema invia un messaggio di richiesta di eliminazione ad un [curatore](Ruoli#curatore).
+
+**Validazione** <br/>
+Il curatore, riceve la richiesta di aggiornamento e analizza le informazioni oggetto della richiesta. Il curatore accetta la richiesta di eliminazione. 
+
+**Conclusione e prodotti** <br/>
+Il sistema elimina il contenuto richiesto dalla piattaforma.
+
 
 ## Esecuzione report
--
+Il contributor autorizzato accede alla alla piattaforma con la necessità di eliminare un certo contenuto presente nella piattaforma. Il contributor autorizzato inserisce le sue credenziali. Il sistema restituisce la sessione al contributor autorizzato. Il contributor autorizzato accede alla [sezione di reportistica](Glossario#sezione-di-reportistica). Il sistema reindirizza il contributor autorizzato alla sezione di reportistica. Il contributor autorizzato seleziona il tipo di contenuto che desidera eliminare. Il sistema reindirizza il contributor autorizzato alla pagina di dettaglio dell' aggiornamento riguardo il contenuto richiesto.
+
+**Creazione** <br/>
+Il sistema presenta al contributor autorizzato il modulo contenente le informazioni per l' eliminazione del contenuto desiderato. Il contributor autorizzato riempe il modulo, aggiungendo le informazioni richieste, e invia la richiesta. Il contributor autorizzato esce dalla piattaforma. I
+
+**Conclusione e prodotti** <br/>
+Il sistema elimina automaticamente il suo contenuto dalla piattaforma.
 
 ## Effettua ricorso
--
+
 
 ## Cambio livello utente
 -
