@@ -111,11 +111,8 @@ L'utente autenticato inserisce e/o carica i materiali e invia il messaggio di in
 
 Il sistema riceve il messaggio e aggiorna i materiali relativi al punto di interesse selezionato.
 
-## Effettua ricorso
-TODO
-
 ## Cambio livello utente
-TODO
+TODO (level up automatico)
 
 # Casi d'uso, formato dettagliato
 Descrivere in modo dettagliato un caso d'uso, includendo non solo la sequenza principale ma anche scenari alternativi e dettagli specifici, risulta vantaggioso in contesti in cui è necessario fornire una comprensione approfondita del comportamento del sistema. Questo approccio permette di catturare una gamma più ampia di situazioni e interazioni, offrendo una visione completa delle diverse modalità in cui il caso d'uso può manifestarsi durante l'esecuzione, arricchendo così la documentazione con informazioni più approfondite.
