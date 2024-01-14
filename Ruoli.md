@@ -53,34 +53,3 @@ Ruolo associato a quel colui che "cura" i contenuti del sito, accettando o respi
 Il ruolo di Curatore è da intendersi come una sovrapposizione con il ruolo di Gestore della Piattaforma.
 
 Non è possibile diventare Curatore: la piattaforma arruola _dietro le quinte_ dei Curatori (persone fidate) che si occuperanno delle loro manzioni.
- 
-# Altri attori
-
-## Social Media Manager
-
-## Sindaco
-
-## Gestore Piattaforma
-
-Noi programmatori.
-
-# Permessi
-
-## Legenda
-
-\- -> uguale a precedente
-
-## ACL
-
-|                                                     |        Vedi Nodo        |      Vedi Contest       |        Crea Nodo        |      Crea Contest       |
-| --------------------------------------------------: | :---------------------: | :---------------------: | :---------------------: | :---------------------: |
-|                                   [Utente](#utente) | :ballot_box_with_check: | :ballot_box_with_check: |           :x:           |           :x:           |
-|           [Utente Autenticato](#utente-autenticato) |            -            |            -            |            -            |            -            |
-|                         [Contributor](#contributor) |            -            |            -            | :ballot_box_with_check: |            -            |
-| [Contributor Autorizzato](#contributor-autorizzato) |            -            |            -            |            -            |            -            |
-|       [Social Media Manager](#social-media-manager) |            -            |            -            |            -            |            -            |
-|                             [Animatore](#animatore) |            -            |            -            |            -            | :ballot_box_with_check: |
-|                                 [Sindaco](#sindaco) |            ?            |            ?            |            ?            |            ?            |
-|         [Gestore Piattaforma](#gestore-piattaforma) |            -            |            -            |            -            |            -            |
-
-:ballot_box_with_check: :white_check_mark: :heavy_check_mark: &check; :x: &#10060;
