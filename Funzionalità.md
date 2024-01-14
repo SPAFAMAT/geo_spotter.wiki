@@ -119,7 +119,30 @@ TODO
 
 # Casi d'uso, formato dettagliato
 
-## [Interazione Contest di Contribuzione](Funzionalità#interazione-contest-di-contribuzione)
+## Interazione Contest di Contribuzione
+
+1)L' [utente](ruoli#utente) accede alla [piattaforma](Glossario#piattaforma) con la necessità di inserire un nuovo [contest di contribuzione](Glossario#contest-di-contribuzione). 
+
+2)L'utente inserisce le sue credenziali. 
+
+3)Il sistema restituisce la sessione all' [animatore](ruoli#animatore).
+
+4)L'animatore accede alla [sezione di aggiornamento](Glossario#sezione-di-aggiornamento). 
+
+5)Il sistema reindirizza l'animatore nella sezione di aggiornamento. 
+
+6)L' animatore richiede al sistema la creazione di un contest di contribuzione. 
+
+7)Il sistema presenta all'animatore il modulo contenente le informazioni per la creazione del contest richiesto. 
+
+8)L'animatore riempe il modulo aggiungendo le informazioni richieste. 
+    8.1)Il sistema invia un messaggio di richiesta di adesione a tutti i soggetti coinvolti nel contest. L'animatore esce dalla piattaforma. I [contributors](ruoli#contributor) e/o [contributos autorizzati](ruoli#contributor-autorizzato) coinvolti ricevono la richiesta di adesione. I contributors e/o contributos autorizzati coinvolti accettano la richiesta di adesione. Il sistema riceve la risposta alla richiesta di adesione. Il sistema pubblica il contest di contribuzione nella piattaforma (alla prima risposta positiva).
+
+**Consultazione** <br/>
+L' [utente](ruoli#utente) accede alla piattaforma. L'utente accede alla [sezione di navigazione](Glossario#sezione-di-navigazione). Il sistema reindirizza l'utente nella sezione di navigazione. L'utente seleziona il contest di contribuzione. Il sistema reindirizza l'utente nella sezione di visualizzazione di dettaglio del contest di contribuzione. L'utente consulta le statistiche del contest e i vari materiali prodotti dell' iniziativa. Terminata la consultazione, l'utente esce dalla piattaforma.
+
+**Conclusione e prodotti** <br/>
+Il sistema, allo scadere del tempo, rende _non visibile_ il contest di contribuzione. Il sistema invia i contenuti prodotti dai contributor aderenti all'iniziativa ad un curatore. Il curatore riceve le richieste di aggiornarmento dei contenuti prodotti dai contributor. Il curatore accetta le [richieste di aggiornarmento](Glossario#richiesta-di-aggiornamento) dei contenuti prodotti dai contributor. Il sistema aggiunge i nuovi contenuti.
 
 
 # Diagramma dei casi d'uso
