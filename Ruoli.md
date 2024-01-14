@@ -9,17 +9,14 @@ GeoSpotter è da considerarsi come una piattaforma (in termini di privilegi) **m
 L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite upranking) è il ruolo di curatore. Si assume che i curatori (essendo un ruolo molto delicato) vengano incaricati direttamente dalla/dalle figure interne all' organizzazione. 
 
 #Ruoli
-|                                                     |Visualizzazione|Vedi Contest|Crea Nodo|Crea Contest|
-| --------------------------------------------------: | :---------------------: | :---------------------: | :---------------------: | :---------------------: |
-|                                   [Utente](#utente) | :ballot_box_with_check: | :ballot_box_with_check: |           :x:           |           :x:           |
-|           [Utente Autenticato](#utente-autenticato) |            -            |            -            |            -            |            -            |
-|                         [Contributor](#contributor) |            -            |            -            | :ballot_box_with_check: |            -            |
-| [Contributor Autorizzato](#contributor-autorizzato) |            -            |            -            |            -            |            -            |
-|       [Social Media Manager](#social-media-manager) |            -            |            -            |            -            |            -            |
-|                             [Animatore](#animatore) |            -            |            -            |            -            | :ballot_box_with_check: |
-|                                 [Sindaco](#sindaco) |            ?            |            ?            |            ?            |            ?            |
-|         [Gestore Piattaforma](#gestore-piattaforma) |            -            |            -            |            -            |            -            |
-
+|                                                   |Visualizzazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare Contenuti|
+|:-------------------------------------------------:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|
+|[Utente](#utente)                                  |-|      -      |      -           |         -         |    -     |         -        |
+|[Utente Autenticato](#utente-autenticato)          |-|      -      |      -           |         -         |    -     |         -        |
+|[Contributor](#contributor)                        |-|      -      |      -           |         -         |    -     |         -        |
+|[Contributor Autorizzato](#contributor-autorizzato)|-|      -      |      -           |         -         |    -     |         -        |
+|[Animatore](#animatore)                            |-|      -      |      -           |         -         |    -     |         -        |
+|[Curatore](#curatore)                              |-|      -      |      -           |         -         |    -     |         -        |
 ## Utente
 
 E' colui che visita il sito senza aver fatto il login.
