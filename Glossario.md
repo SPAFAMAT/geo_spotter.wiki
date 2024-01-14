@@ -21,11 +21,11 @@ Ad un contest di contribuzione possono partecipare solamente le figure di contri
 * Sinonimi: iniziativa, evento di contribuzione.
 
 # Sezione di aggiornamento
-Sezione dell' applicazione dove è possibile richiedere e aggiungere [contenuti](#Contenuto), [contest di contribuzione](#contest-di-contribuzione) e itinerari.
+Sezione dell' applicazione dove è possibile richiedere l'inserimento e aggiungere direttamente [contenuti](#Contenuto), [contest di contribuzione](#contest-di-contribuzione) e itinerari.
 * Sinonimi: sezione di contribuzione, sezione di inserimento.
 
 # Sezione di reportistica
-Sezione dell' applicazione dove è possibile richiedere e rimuovere [contenuti](#Contenuto) e itinerari.
+Sezione dell' applicazione dove è possibile richiedere l'eliminazione e rimuovere direttamente [contenuti](#Contenuto) e itinerari.
 * Sinonimi: sezione di segnalazione, sezione di reportistica, sezione di eliminazione.
 
 # Sezione di navigazione
