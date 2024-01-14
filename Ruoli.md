@@ -13,7 +13,7 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 |[Utente](#utente)                                  |       👍      |      -           |         -         |    -     |         -        |-|-|-|
 |[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
 |[Contributor](#contributor)                        |       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
-|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        |👍|-|-|
+|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
 |[Animatore](#animatore)                            |       👍      |      -           |         -         |    -     |         -        |-|-|-|
 |[Curatore](#curatore)                              |       👍      |      -           |         -         |    -     |         -        |-|-|-|
 ## Utente
