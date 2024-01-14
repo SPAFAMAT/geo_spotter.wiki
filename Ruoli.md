@@ -8,12 +8,12 @@ GeoSpotter è da considerarsi come una piattaforma (in termini di privilegi) **m
 **Curatore, il ruolo esclusivo** <br/>
 L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite upranking) è il ruolo di curatore. Si assume che i curatori (essendo un ruolo molto delicato) vengano incaricati direttamente dalla/dalle figure interne all' organizzazione. 
 
-|                                                   |Visualizzazione|Richiedere inserimento|Richiedere eliminazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare Contenuti|
+|                                                   |Visualizzazione|Inserire materiale|Richiedere inserimento|Richiedere eliminazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare Contenuti|
 |:-------------------------------------------------:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|-|-|
 |[Utente](#utente)                                  |       👍      |      -           |         -         |    -     |         -        |-|-|
-|[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |        👍         |    -     |         -        |-|-|
-|[Contributor](#contributor)                        |       👍      |      -           |         -         |    -     |         -        |-|-|
-|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      -           |         -         |    -     |         -        |-|-|
+|[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |         -         |    -     |         -        |-|-|
+|[Contributor](#contributor)                        |       👍      |      👍         |         👍         |   👍     |         -        |-|-|
+|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        |-|-|
 |[Animatore](#animatore)                            |       👍      |      -           |         -         |    -     |         -        |-|-|
 |[Curatore](#curatore)                              |       👍      |      -           |         -         |    -     |         -        |-|-|
 ## Utente
