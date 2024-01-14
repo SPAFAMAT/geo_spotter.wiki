@@ -10,12 +10,12 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 
 |                                                   |Visualizzazione|Inserire materiale|Richiedere inserimento|Richiedere eliminazione|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare Contenuti|
 |:-------------------------------------------------:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|-|-|
-|[Utente](#utente)                                  |       👍      |      -           |         -         |    -     |         -        |-|-|
-|[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |         -         |    -     |         -        |-|-|
-|[Contributor](#contributor)                        |       👍      |      👍         |         👍         |   👍     |         -        |-|-|
-|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        |-|-|
-|[Animatore](#animatore)                            |       👍      |      -           |         -         |    -     |         -        |-|-|
-|[Curatore](#curatore)                              |       👍      |      -           |         -         |    -     |         -        |-|-|
+|[Utente](#utente)                                  |       👍      |      -           |         -         |    -     |         -        |-|-|-|
+|[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
+|[Contributor](#contributor)                        |       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
+|[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        |-|-|-|
+|[Animatore](#animatore)                            |       👍      |      -           |         -         |    -     |         -        |-|-|-|
+|[Curatore](#curatore)                              |       👍      |      -           |         -         |    -     |         -        |-|-|-|
 ## Utente
 
 E' colui che visita il sito senza aver fatto il login.
