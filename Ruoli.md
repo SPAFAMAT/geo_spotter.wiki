@@ -14,8 +14,8 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 |[Utente Autenticato](#utente-autenticato)          |       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
 |[Contributor](#contributor)                        |       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
 |[Contributor Autorizzato](#contributor-autorizzato)|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
-|[Animatore](#animatore)                            |       👍      |      -           |         -         |    -     |         -        |-|-|-|
-|[Curatore](#curatore)                              |       👍      |      -           |         -         |    -     |         -        |-|-|-|
+|[Animatore](#animatore)                            |       👍      |      👍           |         👍         |    👍     |         👍        |👍|👍|-|
+|[Curatore](#curatore)                              |       👍      |      👍           |         👍         |    👍     |         👍        |👍|-|👍|
 ## Utente
 
 E' colui che visita il sito senza aver fatto il login.
