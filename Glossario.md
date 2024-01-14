@@ -40,7 +40,7 @@ Termine generico che rappresenta il software nella sua interezza.
 Richiesta di aggiornamento di un certo [contenuto](#contenuto) o itinerario fatta da un [contributor](ruoli#contributor) e inviata ad un [animatore](ruoli#animatore).
 * Sinonimi: domanda di aggiornamento, proposta di aggiornamento.
 
-# Materiali
+# Materiale
 Materiali relativi ad un certo [contenuto](#contenuto).
 * Sinonimi:
 ##Esempio
