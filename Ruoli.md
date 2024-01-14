@@ -44,7 +44,7 @@ Qualora questo ruolo, data la sua grande libertà, impieghi scorrettamente il su
 
 Ruolo associato ad un utente autenticato possessore di un punteggio di 800 o più.
 
-Rispetto al ruolo discendente(Contributor Autorizzato), ha la possibilità di organizzare e aggiungere alla piattaforma dei contest di contribuzione.
+Rispetto al ruolo discendente(Contributor Autorizzato), ha la possibilità di organizzare e aggiungere alla piattaforma dei [contest di contribuzione](Glossario#contest-di-contribuzione).
 
 
 ## Curatore
