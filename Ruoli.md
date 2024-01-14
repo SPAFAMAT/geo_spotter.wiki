@@ -2,7 +2,7 @@
 In GeoSpotter sono presenti diversi ruoli (con diversi oneri e onori) che hanno la possibilità di compiere azioni differenti all' interno della piattaforma.
 I ruoli sotto riportati sono emersi grazie alla specifica fornita: a quest'ultima però sono stati aggiunti diversi punti _personalizzati_.
 
-## GeoSpotter e upranking a punteggio
+### GeoSpotter e upranking a punteggio
 GeoSpotter è da considerarsi come una piattaforma (in termini di privilegi) **meritocratica**: una volta registrati si otterrà un profilo con punteggio uguale a zero; utilizzando la piattaforma e compiendo azioni utili alla contribuzione della stessa, il sistema aggiungerà punteggio a quel profilo. Ad ogni certa azione viene aggiunto un certo punteggio. Ci sono quindi dei _threshold_ che, se superati, permettono di _salire di livello_, cambiando il ruolo dell' utente.
 
 **Curatore, il ruolo esclusivo** <br/>
