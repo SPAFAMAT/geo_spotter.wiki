@@ -1,4 +1,4 @@
-# Quali funzionalità offre geo_spotter?
+# Quali funzionalità offre GeoSpotter?
 GeoSpotter è una piattaforma che valorizza e digitalizza le varie località presenti nella penisola.
 Questa valorizzazione e digitalizzazione viene fatta attraverso il **caricamento**, **management**, e **consultazione** da parte degli utenti di contenuti di diverso tipo.
 In questa sezione verranno analizzate le **funzionalità offerte dal software**.
