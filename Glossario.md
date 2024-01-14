@@ -1,3 +1,7 @@
+
+### Struttura grammaticale
+Nella stesura dei requisiti, in termini di struttura grammaticale dei casi d'uso (sia nella versione base che dettagliata) è stata utilizzata la struttura: <soggetto> <azione> <complemento>, l'articolo affiancato al soggetto è sempre del tipo "la/il".
+
 # Punto di Interesse
 Un punto di interesse è un punto, punto con delle coordinate, posizionato nella sezione di navigazione.
 
@@ -46,24 +50,12 @@ Materiali relativi ad un certo [contenuto](#contenuto).
 ##Esempio
 Foto, recensioni, ...
 
+# Punteggio
 
-# ---
-# Punti Fiducia
+E' un punteggio assegnato a ogni [utente autenticato](ruoli#utente-autenticato), indice della loro attività (e affidabilità) nella piattaforma.
+Al crescere delle azioni fatte da un utente autenticato, quest'ultimo riceverà come ricompensa delle sue azioni contributive un punteggio. 
 
-E' un punteggio assegnato a ogni [Contributor](ruoli#contributor) che mostra quando fidarsi di loro. 
-Per aumentare i punti fiducia bisogna proporre e farsi accettare nuovi contenuti sulla piattaforma.
-Raggiunto un tot di punti, si può fare richiesta per diventare un [Contributor Autorizzato](actors.md#contributor-autorizzato).
+Il punteggio posseduto da un utente ne decreta il [ruolo ](Ruoli#utenti-e-ruoli).
 
-# Struttura grammaticale
-Nella stesura dei requisiti, in termini di struttura grammaticale dei casi d'uso (sia nella versione base che dettagliata) è stata utilizzata la struttura: <soggetto> <azione> <complemento>, l'articolo affiancato al soggetto è sempre del tipo "la/il".
 
-## Glossario
 
-* S per partecipare è necessario essere invitati. Non aperto a tutti.
-* Contenuto: 
-* Sezione di navigazione: mappa
-* Sezione di aggiornamento: dove posso effettuare richieste di report o inserimento.
-* Barra di ricerca di un punto di interesse: dove è possibile ricercare un nodo per il suo nome.
-* Informazioni (creazione di un contest di contribuzione): aperto o chiuso, contributor e/o contributor autorizzati invitati, durata del contest, location del contest, animatore coinvolto.
-* Informazioni (visualizzazione punto di interesse):
-* Informazioni (visualizzazione di un itinerario): punti di interesse coinvolti, durata e numero di utenti che l'hanno percorso.
