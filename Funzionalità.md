@@ -102,9 +102,9 @@ Il sistema presenta al contributor autorizzato il modulo contenente le informazi
 
 **Conclusione e prodotti** <br/>
 Il sistema elimina automaticamente il suo contenuto dalla piattaforma.
-<script>console.log("ciao");</script>
-## Effettua ricorso
 
+## Effettua ricorso
+<script>console.log("ciao")</script>
 
 ## Cambio livello utente
 -
