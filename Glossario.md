@@ -12,7 +12,7 @@ Attribuito ad un contest di contribuzione, indica che l'accesso a quel contest d
 Qualsiasi entità all' interno della piattaforma. Un contenuto può essere aggiunto, rimosso o modificato.
 * Sinonimi: **informazione, soggetto**.
 ### Esempio
-Punto di interesse, foto, recensione,  ...
+Punto di interesse, itinerario, contest di contribuzione,  ...
 
 # Contest di contribuzione
 Un contest di contribuzione è un iniziativa organizzata da un curatore utile a produrre nuovi contenuti in un dato comune.
@@ -39,6 +39,13 @@ Termine generico che rappresenta il software nella sua interezza.
 # Richiesta di aggiornamento
 Richiesta di aggiornamento di un certo [contenuto](#contenuto) o itinerario fatta da un [contributor](ruoli#contributor) e inviata ad un [animatore](ruoli#animatore).
 * Sinonimi: domanda di aggiornamento, proposta di aggiornamento.
+
+# Materiali
+Materiali relativi ad un certo [contenuto](#contenuto).
+* Sinonimi:
+##Esempio
+Foto, recensioni, ...
+
 
 # ---
 # Punti Fiducia
