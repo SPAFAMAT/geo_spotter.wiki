@@ -9,13 +9,14 @@ GeoSpotter è da considerarsi come una piattaforma (in termini di privilegi) **m
 L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite upranking) è il ruolo di curatore. Si assume che i curatori (essendo un ruolo molto delicato) vengano incaricati direttamente dalla/dalle figure interne all' organizzazione. 
 
 | |Punteggio|Visualizzazione|Inserire materiale|Richiedere inserimento contenuti|Richiedere eliminazione contenuti|Inserire contenuti|Eliminare contenuti|Creare CdC|Validare contenuti richiesti|
-|:-------------------------------------------------:|:---:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|-|-|-|
-|[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |-|-|-|
-|[Utente Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        |-|-|-|-|
-|[Contributor](#contributor)                        |50-199|       👍      |      👍         |         👍         |   👍     |         -        |-|-|-|
-|[Contributor Autorizzato](#contributor-autorizzato)|200-799|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 |-|-|
-|[Animatore](#animatore)                            |800+|       👍      |      👍           |         👍         |    👍     |         👍        |👍|👍|-|
-|[Curatore](#curatore)                              |-|       👍      |      👍           |         👍         |    👍     |         👍        |👍|-|👍|
+|:-------------------------------------------------:|:---:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:| - | - | - |
+|[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        | - | - | - |
+|[Utente Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        | - | - | - | - |
+|[Contributor](#contributor)                        |50-199|       👍      |      👍         |         👍         |   👍     |         -        | - | - | - |
+|[Contributor Autorizzato](#contributor-autorizzato)|200-799|       👍      |      👍           |         👍         |    👍     |         👍        | 
+ 👍 | - | - |
+|[Animatore](#animatore)                            |800+|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 | 👍 | - |
+|[Curatore](#curatore)                              |-|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 | - | 👍 |
 
 ## Utente
 
