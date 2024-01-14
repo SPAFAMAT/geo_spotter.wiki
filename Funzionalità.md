@@ -128,13 +128,6 @@ Descrivere in modo dettagliato un caso d'uso, includendo non solo la sequenza pr
 
 ### Pre-Condizioni
 
-1.
-1.
-1.
-1.
-1.
-1.
-1.
 ### Post-Condizioni
 
 ### Sequenza principale
