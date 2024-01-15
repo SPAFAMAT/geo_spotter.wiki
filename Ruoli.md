@@ -21,18 +21,19 @@ L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite
 
 Ruolo associato ad un utente base. Non è da cosiderarsi un vero e proprio ruolo, è un utente senza autenticazione.
 
+## Ruolo
 ## Utente Autenticato
 
 Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 0 e 49.
 
 Ha la possibilità di aggiungere [materiali](Glossario#materiale) a vari [contenuti](Glossario#contenuto) presenti nella piattaforma.
-
+## Ruolo
 ## Contributor
 
 Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 50 e 199.
 
 Rispetto al ruolo discendente (Utente Autenticato), ha la possibilità di effettuare richieste di aggiornamento ed eliminazione di contenuti nella piattaforma. Le richieste dovranno poi essere accettate (o rifiutate) da un [Curatore](#curatore).
-
+## Ruolo
 ## Contributor Autorizzato
 
 Ruolo associato ad un utente autenticato possessore di un punteggio compreso tra 200 e 799.
@@ -41,17 +42,18 @@ Rispetto al ruolo discendente (Contributor), ha la possibilità di inserire ed e
 Non ha bisogno del consenso (o dissenzo) di un [Curatore](#curatore) per effettuare le sue operazioni.
 
 Qualora questo ruolo, data la sua grande libertà, impieghi scorrettamente il suo potere nella piattaforma, può intervenire un Curatore ad eliminare e regolare i contenuti da esso aggiunti/eliminati.
-
+## Ruolo
 ## Animatore
 
 Ruolo associato ad un utente autenticato possessore di un punteggio di 800 o più.
 
 Rispetto al ruolo discendente(Contributor Autorizzato), ha la possibilità di organizzare e aggiungere alla piattaforma dei [contest di contribuzione](Glossario#contest-di-contribuzione).
 
-
+## Ruolo
 ## Curatore
 
 Ruolo associato a quel colui che "cura" i contenuti del sito, accettando o respingendo proposte fatte da Contributor e moderando (nella sua interezza) il contenuto della piattaforma.
 Il ruolo di Curatore è da intendersi come una sovrapposizione con il ruolo di Gestore della Piattaforma.
 
 Non è possibile diventare Curatore: la piattaforma arruola _dietro le quinte_ dei Curatori (persone fidate) che si occuperanno delle loro manzioni.
+## Ruolo
