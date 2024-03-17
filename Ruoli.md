@@ -8,10 +8,10 @@ GeoSpotter è da considerarsi come una piattaforma (in termini di privilegi) **m
 **Curatore, il ruolo esclusivo** <br/>
 L'unico ruolo che è da considerarsi esclusivo (quindi non raggiungibile tramite upranking) è il ruolo di curatore. Si assume che i curatori (essendo un ruolo molto delicato) vengano incaricati direttamente dalla/dalle figure interne all' organizzazione. 
 
-| |Punteggio|Visualizzazione|Inserire [materiale](Glossario#materiale)|Richiedere inserimento contenuti|Richiedere eliminazione contenuti|Inserire contenuti|Eliminare contenuti|Creare [CdC](Glossario#contest-di-contribuzione)|Validare contenuti richiesti|
+| |Punteggio|Visualizzazione|Inserire [contenuti](Glossario#materiale)|Richiedere inserimento contenuti|Richiedere eliminazione contenuti|Inserire contenuti|Eliminare contenuti|Creare [CdC](Glossario#contest-di-contribuzione)|Validare contenuti richiesti|
 |:-------------------------------------------------:|:---:|:-------------:|:----------------:|:-----------------:|:--------:|:----------------:|:--:|:--:|:--:|
-|[Utente](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |   -    |   -   |   -   | - |
-|[Utente Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        | - | - | - | - |  - |
+|[Turista](#utente)                                  |-|       👍      |      -           |         -         |    -     |         -        |   -    |   -   |   -   | - |
+|[Turista Autenticato](#utente-autenticato)          |0-49|       👍      |      👍         |         -         |    -     |         -        | - | - | - | - |  - |
 |[Contributor](#contributor)                        |50-199|       👍      |      👍         |         👍         |   👍     |         -        | - | - | - |
 |[Contributor Autorizzato](#contributor-autorizzato)|200-799|       👍      |      👍           |         👍         |    👍     |         👍   | 👍 | - | - |
 |[Animatore](#animatore)                            |800+|       👍      |      👍           |         👍         |    👍     |         👍        | 👍 | 👍 | - |
